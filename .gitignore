@@ -1,0 +1,8 @@
+# Instructor materials (solutions) are kept out of this public repo
+instructor/
+
+# Secrets and local files
+.env
+.DS_Store
+.ipynb_checkpoints/
+__pycache__/

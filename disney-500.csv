@@ -1,0 +1,501 @@
+ItemId,ReportDate,Location,ProductCodeDescription,Found Notes,PredictedItemType1,PredictedItemType1Confidence,PredictedItemType2,PredictedItemType2Confidence,Status
+LF-2025-00001,2025-01-03,Animal Kingdom,Cooler,"Contigo backpack cooler, navy blue",Cooler,0.82,Backpack,0.11,Unclaimed
+LF-2025-00002,2025-01-03,Disney Springs,Wallet,"Light pink wristlet wallet, contents: a driver's license",Pouch,0.38,Pocketbook/Purse,0.12,Returned to Guest
+LF-2025-00003,2025-01-08,Typhoon Lagoon,Pouch,Teal pouch containing a pill case and glasses,Pouch,0.95,Toiletry bag,0.02,Claimed
+LF-2025-00004,2025-01-08,Animal Kingdom,Cooler,Clear Yeti cooler,Cooler,0.81,Lunch Bag or Box,0.07,Shipped
+LF-2025-00005,2025-01-08,Animal Kingdom,Coat - Jacket,"Pink Patagonia zip-up jacket, size toddler 3T",Vest,0.4,Coat - Jacket,0.28,Returned to Guest
+LF-2025-00006,2025-01-09,Disney Springs,Backpack,Brown Adidas backpack with clothing and snacks,Backpack,0.93,Pocketbook/Purse,0.02,Returned to Guest
+LF-2025-00007,2025-01-12,EPCOT,Kindle or eReader Device,Kindle Paperwhite in purple cover,Kindle or eReader Device,0.64,iPad,0.31,Unclaimed
+LF-2025-00008,2025-01-13,Disneyland Park,Laptop,"Acer Aspire in clear sleeve, will not turn on",Laptop,0.74,Tablet,0.19,Shipped
+LF-2025-00009,2025-01-13,Disney Springs,Prescription glasses,Kids silver prescription glasses with strap,Prescription glasses,0.9,Pill Case,0.04,Unclaimed
+LF-2025-00010,2025-01-14,Disney California Adventure,Vest,"Fleece-lined light pink vest, zip up",Sweater,0.58,Vest,0.23,Discarded
+LF-2025-00011,2025-01-14,Disney Springs,Headphones,Kids beige wired headphones with Maleficent,Headphones,0.66,Airpods/Case,0.1,Claimed
+LF-2025-00012,2025-01-14,Magic Kingdom,Travel mug,"Yeti travel mug, white, 20 oz",Travel mug,0.73,Water bottle,0.14,Returned to Guest
+LF-2025-00013,2025-01-16,Hollywood Studios,iPad,"iPad, a band logo sticker on back",iPad,0.65,Kindle or eReader Device,0.22,Claimed
+LF-2025-00014,2025-01-17,Magic Kingdom,Duffle bag,Light pink Columbia gym bag; name label present (redacted),Duffle bag,0.71,Backpack,0.23,Donated
+LF-2025-00015,2025-01-19,Hollywood Studios,Cap,"Moana cap, youth size",Cap,0.79,Hat,0.12,Returned to Guest
+LF-2025-00016,2025-01-21,Disney Cruise Line,Disney MagicBands,Light blue MagicBand with Judy Hopps design,Disney MagicBands,0.84,Jewelry multiple types,0.04,Unclaimed
+LF-2025-00017,2025-01-21,Magic Kingdom,Jeans,Kids gold denim jeans; engraved initials (redacted),Jeans,0.68,Shirt,0.17,Unclaimed
+LF-2025-00018,2025-01-22,Magic Kingdom,Disney MagicBands,Elsa MagicBand+,Disney MagicBands,0.66,Jewelry multiple types,0.13,Shipped
+LF-2025-00019,2025-01-23,Disney Springs,Toy,Encanto toy set in bag,Toy,0.95,Disney Souvenir,0.04,Shipped
+LF-2025-00020,2025-01-26,Disney California Adventure,Laptop,"Lenovo Yoga in teal sleeve, will not turn on",MacBook,0.51,Laptop,0.38,Unclaimed
+LF-2025-00021,2025-01-27,Magic Kingdom,Shirt,"Pink Encanto t-shirt, adult M",Sweater,0.54,Shirt,0.41,Returned to Guest
+LF-2025-00022,2025-01-28,Disney California Adventure,Disney MagicBands,"Up MagicBand+, linked to guest account",Jewelry multiple types,0.55,Disney MagicBands,0.21,Claimed
+LF-2025-00023,2025-02-02,Disney Springs,Food,Leftover food container - discarded,Food,0.92,Cooler,0.07,Shipped
+LF-2025-00024,2025-02-02,EPCOT,Nintendo,Nintendo Switch in The Lion King case with games,Nintendo,0.85,Electronics - Other,0.08,Shipped
+LF-2025-00025,2025-02-03,Magic Kingdom,Perfume,YSL perfume bottle,Perfume,0.77,Cologne,0.2,Unclaimed
+LF-2025-00026,2025-02-04,EPCOT,Wallet,"Clear Simba wallet with a debit card, family photos, a park ticket",Wallet,0.79,Pocketbook/Purse,0.15,Unclaimed
+LF-2025-00027,2025-02-04,EPCOT,Sweater,"Blue knit sweater with Princess Tiana on front, XL; engraved initials (redacted)",Sweater,0.89,Shirt,0.03,Unclaimed
+LF-2025-00028,2025-02-06,Animal Kingdom,Shoes,Yellow slip-on shoes; name label present (redacted),Shoes,0.68,Boots,0.22,Returned to Guest
+LF-2025-00029,2025-02-08,Animal Kingdom,Swimwear,Yellow two-piece swimsuit in a wet bag,Swimwear,0.78,Dress -  Skirt,0.12,Donated
+LF-2025-00030,2025-02-09,Disney Cruise Line,Swim Goggles,Orange Speedo swim goggles,Swim Goggles,0.91,Sunglasses,0.05,Discarded
+LF-2025-00031,2025-02-11,Disney California Adventure,Coat - Jacket,"Zara puffer jacket in orange with hood, XL",Coat - Jacket,0.65,Hoodie,0.32,Unclaimed
+LF-2025-00032,2025-02-11,Resort Bus,Toy,Up toy set in bag,Toy,0.98,Stuffed Toy,0.01,Claimed
+LF-2025-00033,2025-02-11,EPCOT,Cap,"Marvel cap, youth size",Cap,0.72,Hat,0.09,Unclaimed
+LF-2025-00034,2025-02-11,Magic Kingdom,Tablet,"Amazon Fire tablet, lock screen shows a plain black background, PIN required",Tablet,0.82,Kindle or eReader Device,0.05,Unclaimed
+LF-2025-00035,2025-02-14,Resort Hotel,Sunglasses,"Kids Lightning McQueen sunglasses, grey",Sunglasses,0.69,Prescription glasses,0.15,Claimed
+LF-2025-00036,2025-02-14,EPCOT,Laptop,"Microsoft Surface in red sleeve, will not turn on",Laptop,0.65,Tablet,0.2,Unclaimed
+LF-2025-00037,2025-02-15,Disneyland Park,Travel mug,"Simple Modern travel mug, tan, 64 oz",Travel mug,0.93,Water bottle,0.02,Donated
+LF-2025-00038,2025-02-16,Magic Kingdom,Water bottle,"Hydro Flask water bottle, blue, covered in sports team stickers",Water bottle,0.7,Drinking cup,0.27,Returned to Guest
+LF-2025-00039,2025-02-16,Monorail,Sweater,"Grey knit sweater with Lightning McQueen on front, toddler 3T",Sweater,0.67,Hoodie,0.15,Shipped
+LF-2025-00040,2025-02-17,Animal Kingdom,Disney Minnie/Mickey Ears,"Baby Yoda ears headband, yellow",Disney Souvenir,0.54,Disney Minnie/Mickey Ears,0.15,Shipped
+LF-2025-00041,2025-02-19,Disney California Adventure,Kindle or eReader Device,"Kobo e-reader, purple sleeve",Kindle or eReader Device,0.79,iPad,0.13,Discarded
+LF-2025-00042,2025-02-20,Blizzard Beach,Swimwear,"Red swim trunks, M",Swimwear,0.65,Dress -  Skirt,0.24,Unclaimed
+LF-2025-00043,2025-02-21,Resort Hotel,Coat - Jacket,"Reversible blue and navy blue jacket, Under Armour, adult L",Coat - Jacket,0.66,Sweater,0.14,Claimed
+LF-2025-00044,2025-02-22,Magic Kingdom,Ski Goggles,Youth tan ski goggles,Ski Goggles,0.67,Sunglasses,0.24,Unclaimed
+LF-2025-00045,2025-02-22,Magic Kingdom,Assorted Items,Bag with clothing and a silver hat,Assorted Items,0.88,Not Listed,0.1,Claimed
+LF-2025-00046,2025-02-22,Hollywood Studios,Stuffed Toy,"Goofy plush, silver",Stuffed Toy,0.84,Toy,0.11,Returned to Guest
+LF-2025-00047,2025-02-23,Magic Kingdom,iPhone,"iPhone 14 in white case, lock screen shows a cat",iPhone,0.78,"Android, Blackberry, Windows, Other",0.18,Unclaimed
+LF-2025-00048,2025-02-24,Magic Kingdom,Water bottle,Hydro Flask bottle with Cinderella design,Water bottle,0.94,Travel mug,0.05,Returned to Guest
+LF-2025-00049,2025-02-25,Hollywood Studios,iPhone,iPhone 15 Pro with Stitch case and card holder,iPhone,0.97,"Android, Blackberry, Windows, Other",0.02,Shipped
+LF-2025-00050,2025-02-25,Resort Hotel,Coat - Jacket,"Lightweight light pink windbreaker, Carhartt logo on chest",Hoodie,0.38,Sweater,0.3,Donated
+LF-2025-00051,2025-02-26,Resort Bus,Sunglasses,Red polarized sunglasses in case,Sunglasses,0.93,Prescription glasses,0.07,Claimed
+LF-2025-00052,2025-02-28,Disney Cruise Line,Coat - Jacket,"Red leather jacket, adult size youth L",Coat - Jacket,0.71,Vest,0.15,Unclaimed
+LF-2025-00053,2025-02-28,Animal Kingdom,Shoes,"Orange Nike sneakers, kids size",Boots,0.54,Shoes,0.43,Unclaimed
+LF-2025-00054,2025-03-01,Disney Springs,Coat - Jacket,"Reversible red and maroon jacket, H&M, S",Coat - Jacket,0.66,Sweater,0.14,Unclaimed
+LF-2025-00055,2025-03-01,Magic Kingdom,"Android, Blackberry, Windows, Other","Xiaomi, a family photo lock screen, orange case","Android, Blackberry, Windows, Other",0.86,iPhone,0.09,Unclaimed
+LF-2025-00056,2025-03-02,Resort Hotel,Sandals,Kids lavender sandals,Boots,0.55,Shoes,0.23,Donated
+LF-2025-00057,2025-03-03,Disney Cruise Line,Headphones,Kids olive green wired headphones with Elsa,Headphones,0.96,Airpods/Case,0.01,Returned to Guest
+LF-2025-00058,2025-03-03,EPCOT,Disney Bubble Wands,Lightning McQueen bubble wand,Disney Bubble Wands,0.92,Toy,0.02,Unclaimed
+LF-2025-00059,2025-03-05,Disneyland Park,Water bottle,Light pink CamelBak tumbler with straw,Water bottle,0.95,Drinking cup,0.03,Returned to Guest
+LF-2025-00060,2025-03-06,Magic Kingdom,Coat - Jacket,"Clear leather jacket, adult size L",Coat - Jacket,0.78,Vest,0.06,Unclaimed
+LF-2025-00061,2025-03-06,Resort Hotel,Coat - Jacket,"Zip up fleece jacket, black, youth M, zipper pockets; engraved initials (redacted)",Coat - Jacket,0.68,Sweater,0.29,Unclaimed
+LF-2025-00062,2025-03-06,Disneyland Park,Airpods/Case,AirPods Pro in pink silicone case,Airpods/Case,0.71,Headphones,0.24,Donated
+LF-2025-00063,2025-03-06,Hollywood Studios,Prescription glasses,Ray-Ban prescription glasses in grey case,Prescription glasses,0.88,Sunglasses,0.08,Returned to Guest
+LF-2025-00064,2025-03-07,Resort Hotel,Prescription glasses,"Light pink cat-eye glasses, Prada",Prescription glasses,0.82,Pill Case,0.13,Returned to Guest
+LF-2025-00065,2025-03-07,Disney Springs,Toy,Black toy school bus,Toy,0.69,Disney Souvenir,0.27,Unclaimed
+LF-2025-00066,2025-03-08,Disneyland Park,Wallet,"Navy blue Anna wallet with an insurance card, a debit card, a park ticket",Wallet,0.8,Pouch,0.18,Claimed
+LF-2025-00067,2025-03-08,Resort Hotel,Wallet,"Yellow zip-around wallet with a passport, a debit card, coins",Wallet,0.87,Pouch,0.1,Unclaimed
+LF-2025-00068,2025-03-08,Resort Hotel,Shirt,"Pink button-down shirt, Lululemon, adult M",Sweater,0.64,Shirt,0.33,Shipped
+LF-2025-00069,2025-03-10,Resort Hotel,Stuffed Toy,"Nick Wilde plush, olive green",Stuffed Toy,0.67,Toy,0.17,Claimed
+LF-2025-00070,2025-03-11,Resort Hotel,Cooler,Lavender soft cooler with food items; engraved initials (redacted),Cooler,0.81,Backpack,0.06,Unclaimed
+LF-2025-00071,2025-03-12,Animal Kingdom,Coat - Jacket,"Zip up fleece jacket, clear, youth L, zipper pockets",Vest,0.52,Coat - Jacket,0.26,Donated
+LF-2025-00072,2025-03-12,Resort Hotel,Not Listed,Lavender reusable ice packs,Not Listed,0.71,Assorted Items,0.07,Returned to Guest
+LF-2025-00073,2025-03-13,Hollywood Studios,Disney MagicBands,Mickey MagicBand+,Jewelry multiple types,0.49,Disney MagicBands,0.42,Unclaimed
+LF-2025-00074,2025-03-13,Hollywood Studios,Coat - Jacket,"Lightweight red windbreaker, Columbia logo on chest",Coat - Jacket,0.72,Hoodie,0.22,Unclaimed
+LF-2025-00075,2025-03-16,Hollywood Studios,Water bottle,Light blue Zak! tumbler with straw; owner ID inside (redacted),Drinking cup,0.47,Travel mug,0.43,Returned to Guest
+LF-2025-00076,2025-03-17,Disneyland Park,Pouch,Navy blue pouch containing a pill case and glasses,Pouch,0.9,Toiletry bag,0.06,Donated
+LF-2025-00077,2025-03-17,Disney California Adventure,Hoodie,"Star Wars pullover hoodie, orange, adult M",Coat - Jacket,0.49,Hoodie,0.21,Returned to Guest
+LF-2025-00078,2025-03-17,Animal Kingdom,Stuffed Toy,Baby Yoda plush with tags attached,Stuffed Toy,0.93,Toy,0.06,Unclaimed
+LF-2025-00079,2025-03-18,Resort Hotel,Sweater,"Olive green knit sweater with Tinker Bell on front, youth S",Sweater,0.9,Coat - Jacket,0.04,Unclaimed
+LF-2025-00080,2025-03-18,Typhoon Lagoon,iPhone,"iPhone SE, cracked screen, gold case",iPhone,0.94,iPad,0.04,Unclaimed
+LF-2025-00081,2025-03-19,Disney Springs,Sweater,"Zippered silver workout sweater, youth S",Sweater,0.94,Hoodie,0.02,Returned to Guest
+LF-2025-00082,2025-03-20,Blizzard Beach,Wallet,"Orange Judy Hopps wallet with a passport, a debit card",Wallet,0.64,Pocketbook/Purse,0.19,Unclaimed
+LF-2025-00083,2025-03-21,Animal Kingdom,Prescription glasses,"Light blue cat-eye glasses, Maui Jim",Prescription glasses,0.71,Sunglasses,0.24,Claimed
+LF-2025-00084,2025-03-21,Hollywood Studios,Medical Prescriptions,Ozempic pen in red insulated bag,Medical - Other,0.6,Medical Prescriptions,0.23,Returned to Guest
+LF-2025-00085,2025-03-21,Magic Kingdom,Coat - Jacket,"Lightweight blue windbreaker, Zara logo on chest",Coat - Jacket,0.79,Sweater,0.19,Returned to Guest
+LF-2025-00086,2025-03-21,Disney California Adventure,Swimwear,"Light blue swim trunks, youth M",Swimwear,0.74,Assorted Items,0.13,Unclaimed
+LF-2025-00087,2025-03-22,Animal Kingdom,Hat,Youth pink bucket hat with Moana,Hat,0.95,Cap,0.03,Shipped
+LF-2025-00088,2025-03-23,Hollywood Studios,Laptop,"Dell Latitude, lock screen shows a dog",Laptop,0.66,Tablet,0.09,Returned to Guest
+LF-2025-00089,2025-03-24,EPCOT,Disney MagicBands,Ariel MagicBand+,Disney MagicBands,0.94,Jewelry multiple types,0.04,Claimed
+LF-2025-00090,2025-03-27,Hollywood Studios,Laptop,"Asus Zenbook, lock screen shows a family photo",Laptop,0.75,Tablet,0.1,Returned to Guest
+LF-2025-00091,2025-03-27,Magic Kingdom,Shirt,"Green Frozen t-shirt, M",Shirt,0.94,Assorted Items,0.06,Shipped
+LF-2025-00092,2025-03-30,Disneyland Park,Medical - Other,Clear knee brace,Medical - Other,0.95,Medical Prescriptions,0.04,Unclaimed
+LF-2025-00093,2025-03-30,Skyliner,Coat - Jacket,"Carhartt puffer jacket in green with hood, adult L",Coat - Jacket,0.88,Sweater,0.08,Shipped
+LF-2025-00094,2025-03-30,Animal Kingdom,Headphones,Kids clear wired headphones with Anna,Headphones,0.64,Earbuds,0.21,Returned to Guest
+LF-2025-00095,2025-03-31,Animal Kingdom,Gloves,"Teal gloves, youth adult L",Hat,0.42,Gloves,0.39,Shipped
+LF-2025-00096,2025-04-03,Skyliner,Disney Souvenir,Inside Out snow globe; name label present (redacted),Disney Souvenir,0.74,Toy,0.22,Unclaimed
+LF-2025-00097,2025-04-03,Disney California Adventure,Cologne,Versace cologne bottle,Cologne,0.74,Toiletry bag,0.22,Unclaimed
+LF-2025-00098,2025-04-04,Magic Kingdom,Shirt,"Tan Marvel t-shirt, youth M",Shirt,0.83,Assorted Items,0.15,Unclaimed
+LF-2025-00099,2025-04-04,Disney California Adventure,MacBook,"MacBook Pro 14 in, clear, a Mickey head sticker on top",MacBook,0.83,Laptop,0.14,Unclaimed
+LF-2025-00100,2025-04-05,Blizzard Beach,Coat - Jacket,Youth white Columbia coat with hood,Vest,0.56,Coat - Jacket,0.2,Unclaimed
+LF-2025-00101,2025-04-06,Hollywood Studios,Coat - Jacket,"Zip up fleece jacket, olive green, M, zipper pockets",Coat - Jacket,0.79,Sweater,0.17,Claimed
+LF-2025-00102,2025-04-08,Resort Hotel,Disney MagicBands,Kids brown MagicBand,Disney MagicBands,0.73,Jewelry multiple types,0.11,Claimed
+LF-2025-00103,2025-04-09,Resort Hotel,Prescription glasses,Warby Parker prescription glasses in brown case,Prescription glasses,0.7,Sunglasses,0.08,Claimed
+LF-2025-00104,2025-04-10,Monorail,Kindle or eReader Device,"Kobo e-reader, maroon sleeve",Kindle or eReader Device,0.69,iPad,0.27,Unclaimed
+LF-2025-00105,2025-04-12,Disney Springs,Not Listed,Light blue reusable ice packs,Not Listed,0.75,Disney Souvenir,0.14,Shipped
+LF-2025-00106,2025-04-12,Monorail,Blankets,"Minnie baby blanket, green",Blankets,0.86,Assorted Items,0.07,Unclaimed
+LF-2025-00107,2025-04-13,Disney Springs,iPad,"iPad, green case, lock screen shows a family photo",iPad,0.8,Tablet,0.17,Claimed
+LF-2025-00108,2025-04-13,Disney California Adventure,Coat - Jacket,"Orange leather jacket, adult size adult L",Vest,0.5,Sweater,0.2,Unclaimed
+LF-2025-00109,2025-04-18,EPCOT,iPad,"iPad Air in Casetify keyboard case, locked",iPad,0.73,Tablet,0.08,Unclaimed
+LF-2025-00110,2025-04-19,Disneyland Park,Wallet,"Teal zip-around wallet with coins, a park ticket",Wallet,0.8,Pocketbook/Purse,0.1,Unclaimed
+LF-2025-00111,2025-04-19,Hollywood Studios,Kindle or eReader Device,"Kobo e-reader, grey sleeve",Tablet,0.5,iPad,0.26,Returned to Guest
+LF-2025-00112,2025-04-23,Disney Springs,iPhone,iPhone 15 Pro with Judy Hopps case and card holder,iPhone,0.71,iPad,0.1,Unclaimed
+LF-2025-00113,2025-04-23,Disneyland Park,iPad,"iPad Pro in Zugu keyboard case, locked",iPad,0.87,Kindle or eReader Device,0.04,Unclaimed
+LF-2025-00114,2025-04-23,Disneyland Park,Pill Case,Lavender pill case with four compartments,Pill Case,0.74,Medical Prescriptions,0.23,Donated
+LF-2025-00115,2025-04-24,Typhoon Lagoon,Sunglasses,Gold polarized sunglasses in case,Sunglasses,0.89,Ski Goggles,0.09,Returned to Guest
+LF-2025-00116,2025-04-24,Animal Kingdom,Coat - Jacket,Youth grey Eddie Bauer coat with hood,Coat - Jacket,0.86,Vest,0.11,Claimed
+LF-2025-00117,2025-04-24,Magic Kingdom,Luggage strap or Tag,Clear luggage strap,Luggage strap or Tag,0.91,Duffle bag,0.08,Returned to Guest
+LF-2025-00118,2025-04-24,Disney California Adventure,Wallet,"Purple zip-around wallet with coins, a transit card, receipts",Wallet,0.97,Pocketbook/Purse,0.03,Donated
+LF-2025-00119,2025-04-25,Skyliner,Wallet,"Teal zip-around wallet with a driver's license, cash",Wallet,0.91,Pouch,0.07,Unclaimed
+LF-2025-00120,2025-04-28,Disney Springs,Stuffed Toy,Grogu plush with tags attached,Stuffed Toy,0.89,Disney Souvenir,0.03,Shipped
+LF-2025-00121,2025-05-01,Magic Kingdom,Hoodie,"Olive green Under Armour hoodie, size adult L",Hoodie,0.71,Coat - Jacket,0.13,Claimed
+LF-2025-00122,2025-05-03,Disneyland Park,Travel mug,"Yeti travel mug, maroon, 20 oz",Travel mug,0.77,Water bottle,0.18,Shipped
+LF-2025-00123,2025-05-04,Resort Hotel,Coat - Jacket,"Lightweight silver windbreaker, Old Navy logo on chest",Coat - Jacket,0.81,Sweater,0.17,Unclaimed
+LF-2025-00124,2025-05-04,Hollywood Studios,Wallet,"Michael Kors card holder, navy blue, contains receipts, coins, a debit card; owner ID inside (redacted)",Wallet,0.92,Pouch,0.05,Returned to Guest
+LF-2025-00125,2025-05-05,Hollywood Studios,Coat - Jacket,"Reversible black and maroon jacket, Adidas, youth S",Coat - Jacket,0.77,Hoodie,0.11,Shipped
+LF-2025-00126,2025-05-05,Animal Kingdom,Coat - Jacket,"Zip up fleece jacket, tan, L, zipper pockets",Coat - Jacket,0.69,Sweater,0.1,Claimed
+LF-2025-00127,2025-05-05,Resort Hotel,Coat - Jacket,Black denim jacket with Chip and Dale patch,Coat - Jacket,0.71,Hoodie,0.11,Returned to Guest
+LF-2025-00128,2025-05-06,Disney California Adventure,Disney Souvenir,Red Buzz Lightyear sipper cup,Disney Souvenir,0.71,Stuffed Toy,0.12,Unclaimed
+LF-2025-00129,2025-05-06,Disney Springs,Drinking cup,Anna sipper cup,Drinking cup,0.83,Water bottle,0.11,Unclaimed
+LF-2025-00130,2025-05-07,Disney Springs,Coat - Jacket,"Reversible lavender and black jacket, Zara, L",Coat - Jacket,0.82,Hoodie,0.14,Claimed
+LF-2025-00131,2025-05-07,Disneyland Park,Medical Prescriptions,Ozempic pen in light blue insulated bag,Medical Prescriptions,0.81,Medical - Other,0.08,Claimed
+LF-2025-00132,2025-05-08,Disney Cruise Line,Wallet,"Gold Coach wallet containing a debit card, a park ticket",Wallet,0.7,Pouch,0.21,Returned to Guest
+LF-2025-00133,2025-05-09,Resort Hotel,iPad,"iPad mini, clear case, lock screen shows a young child in a costume",iPad,0.98,Tablet,0.01,Unclaimed
+LF-2025-00134,2025-05-09,Disney Cruise Line,Electronics - Other,Navy blue portable power bank,Electronics - Other,0.77,Digital Media Player,0.15,Claimed
+LF-2025-00135,2025-05-11,EPCOT,Prescription glasses,Kids orange prescription glasses with strap,Prescription glasses,0.88,Sunglasses,0.08,Claimed
+LF-2025-00136,2025-05-12,Animal Kingdom,Assorted Items,Bag with clothing and a yellow hat,Assorted Items,0.78,Not Listed,0.1,Returned to Guest
+LF-2025-00137,2025-05-12,Animal Kingdom,Prescription glasses,Light blue round-frame prescription glasses,Prescription glasses,0.74,Sunglasses,0.16,Claimed
+LF-2025-00138,2025-05-14,Magic Kingdom,iPad,"iPad with Speck case and stylus, cracked screen",iPad,0.69,Tablet,0.15,Claimed
+LF-2025-00139,2025-05-15,EPCOT,Water bottle,"Stanley water bottle, gold, covered in a band logo sticker",Water bottle,0.95,Drinking cup,0.03,Unclaimed
+LF-2025-00140,2025-05-16,EPCOT,Coat - Jacket,"Pink trench coat with belt, size adult L",Coat - Jacket,0.97,Hoodie,0.01,Claimed
+LF-2025-00141,2025-05-17,Resort Hotel,Coat - Jacket,"Brown trench coat with belt, size youth L",Hoodie,0.47,Coat - Jacket,0.16,Discarded
+LF-2025-00142,2025-05-18,Disney California Adventure,"Android, Blackberry, Windows, Other","Samsung Galaxy, a cat lock screen, clear case","Android, Blackberry, Windows, Other",0.65,iPhone,0.11,Claimed
+LF-2025-00143,2025-05-18,Hollywood Studios,Charger,Yellow USB-C charger and cable,Charger,0.89,Electronics - Other,0.03,Unclaimed
+LF-2025-00144,2025-05-18,Resort Hotel,Coat - Jacket,"Columbia puffer jacket in clear with hood, 2X; name label present (redacted)",Coat - Jacket,0.66,Vest,0.16,Claimed
+LF-2025-00145,2025-05-20,Resort Hotel,Airpods/Case,"Empty AirPods case, purple Simba cover",Earbuds,0.44,Airpods/Case,0.3,Claimed
+LF-2025-00146,2025-05-21,Disney California Adventure,Water bottle,Stanley bottle with Goofy design,Water bottle,0.94,Travel mug,0.04,Unclaimed
+LF-2025-00147,2025-05-21,Animal Kingdom,"Android, Blackberry, Windows, Other","Motorola, a cartoon character lock screen, olive green case","Android, Blackberry, Windows, Other",0.97,Electronics - Other,0.02,Claimed
+LF-2025-00148,2025-05-21,Disney California Adventure,Coat - Jacket,Light pink denim jacket with Grogu patch,Hoodie,0.5,Coat - Jacket,0.18,Unclaimed
+LF-2025-00149,2025-05-22,Magic Kingdom,Cologne,Yves Saint Laurent cologne,Cologne,0.8,Toiletry bag,0.06,Unclaimed
+LF-2025-00150,2025-05-22,Disney California Adventure,Prescription glasses,Kids pink prescription glasses with strap,Prescription glasses,0.79,Sunglasses,0.18,Shipped
+LF-2025-00151,2025-05-26,Disney California Adventure,Sweater,"Zippered white workout sweater, youth S",Sweater,0.71,Shirt,0.11,Shipped
+LF-2025-00152,2025-05-26,Magic Kingdom,Gloves,Gold mittens,Gloves,0.97,Hat,0.02,Donated
+LF-2025-00153,2025-05-26,Animal Kingdom,Coat - Jacket,"Zip up fleece jacket, teal, S, zipper pockets",Coat - Jacket,0.86,Hoodie,0.05,Returned to Guest
+LF-2025-00154,2025-05-26,Disney Springs,Airpods/Case,AirPods Pro in blue silicone case,Airpods/Case,0.77,Earbuds,0.19,Discarded
+LF-2025-00155,2025-05-27,Disneyland Park,Coat - Jacket,"Lululemon rain shell, yellow, packable hood",Coat - Jacket,0.74,Vest,0.21,Unclaimed
+LF-2025-00156,2025-05-28,Animal Kingdom,Sweater,"Zara tan pullover, youth L; name label present (redacted)",Sweater,0.92,Shirt,0.07,Unclaimed
+LF-2025-00157,2025-05-28,EPCOT,"Android, Blackberry, Windows, Other","Motorola in black case, pattern lock","Android, Blackberry, Windows, Other",0.92,Electronics - Other,0.06,Donated
+LF-2025-00158,2025-05-30,Hollywood Studios,Coat - Jacket,"Uniqlo puffer jacket in beige with hood, youth S",Coat - Jacket,0.81,Sweater,0.13,Donated
+LF-2025-00159,2025-05-31,Disney Springs,Duffle bag,Gold Adidas gym bag,Duffle bag,0.7,Assorted Items,0.08,Unclaimed
+LF-2025-00160,2025-06-01,Magic Kingdom,Backpack,Light blue Grogu mini backpack,Backpack,0.65,Duffle bag,0.12,Shipped
+LF-2025-00161,2025-06-01,Skyliner,Hoodie,"Encanto pullover hoodie, green, toddler 3T; name label present (redacted)",Hoodie,0.67,Sweater,0.3,Claimed
+LF-2025-00162,2025-06-02,Animal Kingdom,Coat - Jacket,"Grey Old Navy zip-up jacket, size XL",Coat - Jacket,0.84,Hoodie,0.07,Returned to Guest
+LF-2025-00163,2025-06-02,Resort Hotel,Medical Prescriptions,Blood pressure pills in beige insulated bag; name label present (redacted),Medical Prescriptions,0.81,Medical - Other,0.16,Unclaimed
+LF-2025-00164,2025-06-03,Hollywood Studios,Laptop,"Lenovo Yoga, green, a school logo sticker on lid",Laptop,0.82,Tablet,0.05,Returned to Guest
+LF-2025-00165,2025-06-03,Resort Hotel,Boots,"Black hiking boots, H&M",Boots,0.71,Sandals,0.16,Unclaimed
+LF-2025-00166,2025-06-04,Disney Springs,Disney Souvenir,Green Chip and Dale light-up spinner,Disney Souvenir,0.68,Stuffed Toy,0.17,Unclaimed
+LF-2025-00167,2025-06-05,EPCOT,Earbuds,Sony earbuds in green case,Headphones,0.52,Earbuds,0.29,Donated
+LF-2025-00168,2025-06-06,Magic Kingdom,Stuffed Toy,Lavender stuffed bear; owner ID inside (redacted),Stuffed Toy,0.69,Disney Souvenir,0.21,Shipped
+LF-2025-00169,2025-06-06,Animal Kingdom,Water bottle,"Stanley water bottle, white, covered in a school logo sticker",Drinking cup,0.55,Water bottle,0.17,Shipped
+LF-2025-00170,2025-06-07,EPCOT,Coat - Jacket,"Nike rain shell, beige, packable hood",Coat - Jacket,0.81,Hoodie,0.07,Unclaimed
+LF-2025-00171,2025-06-08,Resort Hotel,Shirt,"Beige Coco t-shirt, adult L; owner ID inside (redacted)",Shirt,0.66,Assorted Items,0.26,Returned to Guest
+LF-2025-00172,2025-06-08,Disney Springs,iPad,"iPad mini with Casetify case and stylus, cracked screen",iPad,0.78,Tablet,0.09,Unclaimed
+LF-2025-00173,2025-06-08,Disney Cruise Line,Sunglasses,"Kids Grogu sunglasses, olive green",Sunglasses,0.65,Ski Goggles,0.32,Returned to Guest
+LF-2025-00174,2025-06-09,Disney Cruise Line,Food,Unopened baby formula,Food,0.76,Not Listed,0.18,Unclaimed
+LF-2025-00175,2025-06-10,Disney California Adventure,Jewelry multiple types,Silver ring and earrings in pouch,Jewelry multiple types,0.81,Pouch,0.12,Shipped
+LF-2025-00176,2025-06-11,Animal Kingdom,Coat - Jacket,"Reversible maroon and olive green jacket, Zara, adult L",Hoodie,0.61,Coat - Jacket,0.17,Donated
+LF-2025-00177,2025-06-12,Disney Cruise Line,Coat - Jacket,Silver denim jacket with Anna patch,Coat - Jacket,0.64,Vest,0.1,Shipped
+LF-2025-00178,2025-06-12,Hollywood Studios,Cooler,Grey Simple Modern cooler,Cooler,0.87,Backpack,0.09,Discarded
+LF-2025-00179,2025-06-13,Magic Kingdom,Disney Bubble Wands,Moana bubble wand,Disney Bubble Wands,0.73,Disney Souvenir,0.09,Discarded
+LF-2025-00180,2025-06-15,Disney California Adventure,Prescription glasses,Zenni prescription glasses in navy blue case,Pill Case,0.59,Prescription glasses,0.13,Unclaimed
+LF-2025-00181,2025-06-17,Disney Cruise Line,Tablet,"Samsung Galaxy Tab, clear protective case",Tablet,0.92,Kindle or eReader Device,0.05,Returned to Guest
+LF-2025-00182,2025-06-18,Resort Bus,Toy,Green toy school bus,Toy,0.74,Stuffed Toy,0.17,Unclaimed
+LF-2025-00183,2025-06-18,Hollywood Studios,Coat - Jacket,"Purple Arc'teryx zip-up jacket, size youth L",Coat - Jacket,0.75,Hoodie,0.09,Unclaimed
+LF-2025-00184,2025-06-18,Magic Kingdom,iPad,"iPad Air, olive green case, lock screen shows a cat",iPad,0.86,Tablet,0.06,Shipped
+LF-2025-00185,2025-06-18,Hollywood Studios,Jeans,Kids silver denim jeans,Jeans,0.8,Assorted Items,0.08,Unclaimed
+LF-2025-00186,2025-06-19,Magic Kingdom,Laptop,"Lenovo ThinkPad, white, a Mickey head sticker on lid",Laptop,0.8,MacBook,0.11,Unclaimed
+LF-2025-00187,2025-06-20,EPCOT,iPad,"iPad Air, a heart-shaped sticker on back",Tablet,0.45,Kindle or eReader Device,0.24,Unclaimed
+LF-2025-00188,2025-06-21,EPCOT,Disney MagicBands,"Star Wars MagicBand+, linked to guest account",Disney MagicBands,0.64,Jewelry multiple types,0.27,Unclaimed
+LF-2025-00189,2025-06-21,Magic Kingdom,iPad,"iPad mini, light pink case, lock screen shows a car",iPad,0.88,Kindle or eReader Device,0.06,Unclaimed
+LF-2025-00190,2025-06-21,Disney California Adventure,Hat,Youth silver bucket hat with Woody,Hat,0.94,Cap,0.05,Unclaimed
+LF-2025-00191,2025-06-22,Hollywood Studios,Not Listed,Navy blue umbrella,Not Listed,0.74,Disney Souvenir,0.14,Returned to Guest
+LF-2025-00192,2025-06-25,Disney California Adventure,Tablet,"Lenovo Tab, lock screen shows a castle at night, PIN required",Tablet,0.65,Kindle or eReader Device,0.28,Unclaimed
+LF-2025-00193,2025-06-26,Magic Kingdom,Hat,Orange sun hat,Hat,0.67,Cap,0.13,Unclaimed
+LF-2025-00194,2025-06-26,EPCOT,Ski poles,"Youth adjustable ski poles, navy blue",Ski poles,0.72,Ski Goggles,0.1,Returned to Guest
+LF-2025-00195,2025-06-26,Hollywood Studios,Food,Bag of snacks and chips,Food,0.83,Not Listed,0.1,Returned to Guest
+LF-2025-00196,2025-06-26,Animal Kingdom,Duffle bag,Green duffle bag with clothing and toiletries,Duffle bag,0.88,Backpack,0.07,Shipped
+LF-2025-00197,2025-06-27,Hollywood Studios,Wallet,"Light pink Elsa wallet with a debit card, an insurance card, a passport",Wallet,0.91,Pocketbook/Purse,0.06,Claimed
+LF-2025-00198,2025-06-27,EPCOT,Water bottle,Red Nalgene 64 oz bottle; name label present (redacted),Travel mug,0.51,Water bottle,0.27,Shipped
+LF-2025-00199,2025-06-28,EPCOT,Dress -  Skirt,"Maroon floral sundress, women's adult L",Dress -  Skirt,0.82,Swimwear,0.14,Unclaimed
+LF-2025-00200,2025-06-28,Blizzard Beach,Disney Souvenir,Coco foam sword and shield,Disney Souvenir,0.96,Toy,0.04,Returned to Guest
+LF-2025-00201,2025-06-28,Typhoon Lagoon,Disney Minnie/Mickey Ears,Toy Story ears with sequins,Disney Souvenir,0.51,Disney Minnie/Mickey Ears,0.18,Claimed
+LF-2025-00202,2025-06-29,Hollywood Studios,Coat - Jacket,"Light pink Adidas zip-up jacket, size L",Coat - Jacket,0.65,Hoodie,0.23,Unclaimed
+LF-2025-00203,2025-06-30,Hollywood Studios,Laptop,"Microsoft Surface, pink, sports team stickers on lid",Laptop,0.74,MacBook,0.18,Unclaimed
+LF-2025-00204,2025-07-01,EPCOT,Coat - Jacket,Youth purple Eddie Bauer coat with hood,Vest,0.57,Coat - Jacket,0.4,Unclaimed
+LF-2025-00205,2025-07-01,Magic Kingdom,Coat - Jacket,"Lightweight tan windbreaker, Zara logo on chest; name label present (redacted)",Coat - Jacket,0.87,Vest,0.08,Donated
+LF-2025-00206,2025-07-01,Hollywood Studios,Disney Minnie/Mickey Ears,Orange Minnie ears with bow,Disney Minnie/Mickey Ears,0.69,Disney Souvenir,0.1,Unclaimed
+LF-2025-00207,2025-07-03,Disneyland Park,Cooler,Light pink Stanley cooler,Cooler,0.62,Backpack,0.21,Returned to Guest
+LF-2025-00208,2025-07-03,Animal Kingdom,iPad,"iPad in Casetify keyboard case, locked",iPad,0.76,Kindle or eReader Device,0.2,Discarded
+LF-2025-00209,2025-07-03,Skyliner,Wallet,"Tommy Hilfiger card holder, maroon, contains family photos, several credit cards, cash; owner ID inside (redacted)",Wallet,0.66,Pouch,0.18,Unclaimed
+LF-2025-00210,2025-07-04,Resort Hotel,Prescription glasses,"Oakley eyeglasses, tan frames",Prescription glasses,0.77,Pill Case,0.18,Shipped
+LF-2025-00211,2025-07-06,Hollywood Studios,Pillows,Light pink travel neck pillow,Pillows,0.9,Stuffed Toy,0.08,Shipped
+LF-2025-00212,2025-07-07,Magic Kingdom,Travel mug,"Contigo travel mug, teal, 64 oz",Travel mug,0.97,Water bottle,0.01,Discarded
+LF-2025-00213,2025-07-08,Disneyland Park,Sweater,"Navy blue knit sweater with Grogu on front, youth S",Sweater,0.77,Hoodie,0.21,Donated
+LF-2025-00214,2025-07-08,Disney Springs,Coat - Jacket,"Zip up fleece jacket, beige, XS, zipper pockets",Coat - Jacket,0.89,Vest,0.03,Claimed
+LF-2025-00215,2025-07-09,Typhoon Lagoon,Water bottle,Silver Contigo 18 oz bottle,Water bottle,0.87,Drinking cup,0.1,Donated
+LF-2025-00216,2025-07-10,Hollywood Studios,Cap,Grey trucker cap with mesh back,Cap,0.77,Hat,0.13,Unclaimed
+LF-2025-00217,2025-07-12,Disney California Adventure,iPhone,"iPhone 15, cracked screen, navy blue case",iPad,0.52,"Android, Blackberry, Windows, Other",0.19,Shipped
+LF-2025-00218,2025-07-13,Disneyland Park,Assorted Items,Bag with clothing and a blue hat,Assorted Items,0.74,Not Listed,0.08,Claimed
+LF-2025-00219,2025-07-15,Disney Springs,Airpods/Case,"Empty AirPods case, pink Princess Tiana cover; name label present (redacted)",Headphones,0.38,Earbuds,0.31,Unclaimed
+LF-2025-00220,2025-07-15,Resort Hotel,Pocketbook/Purse,"Red Kate Spade crossbody purse with coins, a park ticket",Pocketbook/Purse,0.81,Backpack,0.1,Unclaimed
+LF-2025-00221,2025-07-17,Blizzard Beach,Sunglasses,"Prada aviator sunglasses, yellow lenses",Sunglasses,0.74,Ski Goggles,0.19,Unclaimed
+LF-2025-00222,2025-07-17,Magic Kingdom,Jewelry multiple types,Bag with several jewelry boxes,Not Listed,0.48,Jewelry multiple types,0.39,Unclaimed
+LF-2025-00223,2025-07-17,Disney Cruise Line,Laptop,"Dell XPS in black sleeve, will not turn on",Laptop,0.66,MacBook,0.15,Unclaimed
+LF-2025-00224,2025-07-20,EPCOT,Disney Minnie/Mickey Ears,Moana ears with sequins,Disney Minnie/Mickey Ears,0.97,Disney Souvenir,0.01,Returned to Guest
+LF-2025-00225,2025-07-20,Magic Kingdom,Stuffed Toy,Navy blue stuffed unicorn,Stuffed Toy,0.97,Disney Souvenir,0.01,Shipped
+LF-2025-00226,2025-07-21,Animal Kingdom,Prescription glasses,Pink round-frame prescription glasses,Prescription glasses,0.68,Pill Case,0.24,Donated
+LF-2025-00227,2025-07-21,Hollywood Studios,Vest,"Pink puffy vest, H&M, S; owner ID inside (redacted)",Vest,0.9,Coat - Jacket,0.09,Unclaimed
+LF-2025-00228,2025-07-21,Hollywood Studios,"Android, Blackberry, Windows, Other","OnePlus in purple case, pattern lock","Android, Blackberry, Windows, Other",0.67,iPhone,0.18,Unclaimed
+LF-2025-00229,2025-07-23,EPCOT,Disney Minnie/Mickey Ears,Coco ears with sequins,Disney Souvenir,0.38,Hat,0.27,Shipped
+LF-2025-00230,2025-07-23,Skyliner,Disney MagicBands,"Coco MagicBand+, linked to guest account",Disney MagicBands,0.69,Jewelry multiple types,0.12,Claimed
+LF-2025-00231,2025-07-23,EPCOT,Headphones,Yellow Sony noise-cancelling headphones,Headphones,0.9,Airpods/Case,0.07,Claimed
+LF-2025-00232,2025-07-24,EPCOT,Toy,Dumbo action figure,Toy,0.97,Stuffed Toy,0.01,Claimed
+LF-2025-00233,2025-07-26,Disneyland Park,Cap,Silver trucker cap with mesh back,Cap,0.69,Hat,0.12,Returned to Guest
+LF-2025-00234,2025-07-26,Disneyland Park,Medical Prescriptions,Prescription bottle of antibiotics,Medical Prescriptions,0.78,Pill Case,0.07,Unclaimed
+LF-2025-00235,2025-07-27,Magic Kingdom,Coat - Jacket,Navy blue denim jacket with Maleficent patch,Coat - Jacket,0.65,Sweater,0.28,Shipped
+LF-2025-00236,2025-07-27,EPCOT,Laptop,"Asus Zenbook with school asset tag, no case; engraved initials (redacted)",MacBook,0.35,Tablet,0.16,Shipped
+LF-2025-00237,2025-07-27,EPCOT,Laptop,"Chromebook in black sleeve, will not turn on",Laptop,0.89,Tablet,0.1,Shipped
+LF-2025-00238,2025-07-27,Resort Hotel,Laptop,"Lenovo Yoga in blue sleeve, will not turn on",Laptop,0.91,MacBook,0.08,Shipped
+LF-2025-00239,2025-07-28,Disney Cruise Line,Sweater,"Gap white pullover, toddler 3T",Sweater,0.83,Hoodie,0.14,Unclaimed
+LF-2025-00240,2025-07-28,Magic Kingdom,Wallet,"Fossil card holder, maroon, contains family photos",Wallet,0.85,Pouch,0.08,Shipped
+LF-2025-00241,2025-07-29,Animal Kingdom,Cap,"Haunted Mansion cap, youth size; name label present (redacted)",Cap,0.82,Hat,0.17,Returned to Guest
+LF-2025-00242,2025-07-29,Skyliner,Sandals,Light blue flip-flops,Sandals,0.74,Shoes,0.08,Unclaimed
+LF-2025-00243,2025-07-30,Animal Kingdom,Pillows,Stitch pillow,Stuffed Toy,0.51,Pillows,0.37,Claimed
+LF-2025-00244,2025-07-30,Hollywood Studios,Wallet,"Blue Kate Spade wallet containing coins, a passport",Wallet,0.7,Pouch,0.2,Unclaimed
+LF-2025-00245,2025-07-31,Disney Springs,Coat - Jacket,"Lavender leather jacket, adult size adult L",Coat - Jacket,0.98,Hoodie,0.01,Shipped
+LF-2025-00246,2025-08-01,Disneyland Park,Earbuds,Yellow wireless earbuds in charging case,Earbuds,0.88,Headphones,0.11,Unclaimed
+LF-2025-00247,2025-08-01,Resort Hotel,Stroller,Blue umbrella stroller,Stroller,0.9,Toy,0.09,Claimed
+LF-2025-00248,2025-08-01,Hollywood Studios,Stroller,Navy blue umbrella stroller,Toy,0.36,Not Listed,0.13,Shipped
+LF-2025-00249,2025-08-02,Disney California Adventure,Electronics - Other,GoPro camera in gold housing,Electronics - Other,0.75,Digital Media Player,0.17,Unclaimed
+LF-2025-00250,2025-08-02,Resort Hotel,Laptop,"Dell XPS in olive green sleeve, will not turn on",Laptop,0.94,MacBook,0.05,Returned to Guest
+LF-2025-00251,2025-08-03,Disney Cruise Line,Sunglasses,"Kids Buzz Lightyear sunglasses, pink",Sunglasses,0.9,Ski Goggles,0.07,Returned to Guest
+LF-2025-00252,2025-08-04,Resort Hotel,Laptop,"HP Pavilion with school asset tag, no case",Laptop,0.8,MacBook,0.18,Returned to Guest
+LF-2025-00253,2025-08-04,Disney Springs,Pill Case,Light blue weekly pill case,Pill Case,0.85,Pouch,0.05,Discarded
+LF-2025-00254,2025-08-05,Disney California Adventure,iPad,"iPad in Spigen keyboard case, locked",iPad,0.91,Kindle or eReader Device,0.03,Claimed
+LF-2025-00255,2025-08-05,Disney Springs,Disney Bubble Wands,Judy Hopps bubble wand,Disney Bubble Wands,0.91,Toy,0.06,Claimed
+LF-2025-00256,2025-08-05,EPCOT,Prescription glasses,Kids navy blue prescription glasses with strap,Pill Case,0.42,Sunglasses,0.15,Unclaimed
+LF-2025-00257,2025-08-06,Hollywood Studios,Coat - Jacket,"Zip up fleece jacket, pink, XL, zipper pockets",Coat - Jacket,0.87,Vest,0.09,Shipped
+LF-2025-00258,2025-08-07,Disneyland Park,"Android, Blackberry, Windows, Other","OnePlus in blue case, pattern lock","Android, Blackberry, Windows, Other",0.72,Electronics - Other,0.11,Returned to Guest
+LF-2025-00259,2025-08-09,Blizzard Beach,Coat - Jacket,Youth lavender Patagonia coat with hood,Coat - Jacket,0.84,Hoodie,0.08,Unclaimed
+LF-2025-00260,2025-08-09,Hollywood Studios,Swimwear,Brown two-piece swimsuit in a wet bag,Swimwear,0.96,Dress -  Skirt,0.01,Unclaimed
+LF-2025-00261,2025-08-10,Skyliner,Hoodie,"Silver Patagonia hoodie, size 2X",Hoodie,0.84,Sweater,0.13,Claimed
+LF-2025-00262,2025-08-10,Magic Kingdom,Hat,Youth yellow bucket hat with Judy Hopps; engraved initials (redacted),Hat,0.75,Disney Minnie/Mickey Ears,0.12,Unclaimed
+LF-2025-00263,2025-08-10,EPCOT,Coat - Jacket,"Olive green trench coat with belt, size XL",Coat - Jacket,0.74,Sweater,0.17,Unclaimed
+LF-2025-00264,2025-08-11,Disneyland Park,Coat - Jacket,"Uniqlo rain shell, yellow, packable hood",Coat - Jacket,0.75,Hoodie,0.17,Claimed
+LF-2025-00265,2025-08-11,Magic Kingdom,Wallet,"Lavender zip-around wallet with a hotel key card, a debit card, receipts",Wallet,0.7,Pocketbook/Purse,0.2,Returned to Guest
+LF-2025-00266,2025-08-11,Disney Springs,MacBook,MacBook Pro 14 in in beige neoprene pouch,iPad,0.61,MacBook,0.26,Unclaimed
+LF-2025-00267,2025-08-12,Magic Kingdom,Shirt,"Yellow button-down shirt, Under Armour, toddler 3T",Shirt,0.85,Sweater,0.13,Donated
+LF-2025-00268,2025-08-12,Hollywood Studios,iPad,"iPad Pro with Speck case and stylus, cracked screen; engraved initials (redacted)",Tablet,0.45,Kindle or eReader Device,0.22,Returned to Guest
+LF-2025-00269,2025-08-16,Disney Cruise Line,Digital Media Player,Yoto player with brown cover and story cards,Digital Media Player,0.86,Electronics - Other,0.09,Claimed
+LF-2025-00270,2025-08-17,Disneyland Park,Coat - Jacket,Blue denim jacket with Yoda patch,Coat - Jacket,0.95,Hoodie,0.03,Unclaimed
+LF-2025-00271,2025-08-18,EPCOT,Boots,"Lavender cowboy boots, women's",Boots,0.75,Sandals,0.22,Discarded
+LF-2025-00272,2025-08-18,Magic Kingdom,Prescription glasses,Zoff prescription glasses in clear case,Prescription glasses,0.72,Pill Case,0.11,Claimed
+LF-2025-00273,2025-08-18,Animal Kingdom,Hat,Youth purple bucket hat with Simba,Disney Minnie/Mickey Ears,0.44,Hat,0.19,Discarded
+LF-2025-00274,2025-08-18,Resort Bus,Headphones,Kids green wired headphones with Minnie,Headphones,0.82,Earbuds,0.09,Shipped
+LF-2025-00275,2025-08-19,Magic Kingdom,Coat - Jacket,White denim jacket with Yoda patch,Vest,0.49,Hoodie,0.23,Unclaimed
+LF-2025-00276,2025-08-19,Magic Kingdom,Water bottle,Silver Nalgene tumbler with straw,Water bottle,0.67,Drinking cup,0.15,Unclaimed
+LF-2025-00277,2025-08-20,Animal Kingdom,Water bottle,"Contigo water bottle, maroon, covered in a Mickey head sticker",Water bottle,0.72,Travel mug,0.09,Unclaimed
+LF-2025-00278,2025-08-21,Animal Kingdom,Coat - Jacket,"Eddie Bauer rain shell, light blue, packable hood",Coat - Jacket,0.65,Vest,0.21,Claimed
+LF-2025-00279,2025-08-21,Typhoon Lagoon,Coffee cup,Red Stanley thermos,Coffee cup,0.9,Drinking cup,0.06,Unclaimed
+LF-2025-00280,2025-08-22,Magic Kingdom,Lunch Bag or Box,Pink Yeti lunch box,Lunch Bag or Box,0.82,Pouch,0.06,Claimed
+LF-2025-00281,2025-08-23,Disney Springs,Dress -  Skirt,"Pink Grogu costume dress, toddler 3T",Dress -  Skirt,0.9,Shirt,0.04,Shipped
+LF-2025-00282,2025-08-23,EPCOT,Not Listed,Shopping bag from park merchandise store; name label present (redacted),Not Listed,0.94,Assorted Items,0.06,Unclaimed
+LF-2025-00283,2025-08-24,EPCOT,Shirt,"Yellow The Lion King t-shirt, XL",Assorted Items,0.58,Shirt,0.17,Unclaimed
+LF-2025-00284,2025-08-26,EPCOT,Coat - Jacket,"Grey trench coat with belt, size youth M",Coat - Jacket,0.71,Hoodie,0.2,Shipped
+LF-2025-00285,2025-08-26,Typhoon Lagoon,Coat - Jacket,"Red trench coat with belt, size M",Coat - Jacket,0.79,Sweater,0.18,Unclaimed
+LF-2025-00286,2025-08-26,Magic Kingdom,Wallet,"Blue zip-around wallet with a library card, a gift card",Pouch,0.44,Wallet,0.38,Donated
+LF-2025-00287,2025-08-27,Resort Bus,Coat - Jacket,"Tan trench coat with belt, size youth S",Coat - Jacket,0.68,Sweater,0.11,Unclaimed
+LF-2025-00288,2025-08-29,Blizzard Beach,Sunglasses,"Oakley aviator sunglasses, silver lenses",Sunglasses,0.74,Prescription glasses,0.07,Unclaimed
+LF-2025-00289,2025-08-29,Magic Kingdom,Not Listed,Light pink reusable ice packs,Not Listed,0.65,Assorted Items,0.26,Unclaimed
+LF-2025-00290,2025-08-30,Animal Kingdom,Prescription glasses,Blue round-frame prescription glasses,Prescription glasses,0.75,Sunglasses,0.2,Unclaimed
+LF-2025-00291,2025-08-31,Hollywood Studios,Coat - Jacket,"Navy blue leather jacket, adult size XL",Sweater,0.47,Coat - Jacket,0.29,Claimed
+LF-2025-00292,2025-09-01,Disney California Adventure,Hat,Tan sun hat,Hat,0.97,Cap,0.02,Claimed
+LF-2025-00293,2025-09-01,Skyliner,Notebook,Legal notepad with handwritten notes,Notebook,0.76,Not Listed,0.16,Shipped
+LF-2025-00294,2025-09-02,EPCOT,iPad,"iPad Pro with OtterBox case and stylus, cracked screen; name label present (redacted)",iPad,0.65,Kindle or eReader Device,0.22,Shipped
+LF-2025-00295,2025-09-02,Hollywood Studios,Wallet,"Light pink wristlet wallet, contents: an insurance card",Wallet,0.74,Pocketbook/Purse,0.09,Donated
+LF-2025-00296,2025-09-02,Animal Kingdom,Disney Minnie/Mickey Ears,"Moana ears headband, black",Disney Minnie/Mickey Ears,0.84,Hat,0.11,Claimed
+LF-2025-00297,2025-09-02,Disney Cruise Line,Disney Souvenir,Red Mickey autograph book,Disney Souvenir,0.73,Toy,0.22,Claimed
+LF-2025-00298,2025-09-03,Magic Kingdom,Ski poles,"Youth adjustable ski poles, blue",Not Listed,0.53,Ski poles,0.39,Unclaimed
+LF-2025-00299,2025-09-08,Resort Hotel,Coat - Jacket,"The North Face rain shell, black, packable hood",Coat - Jacket,0.75,Vest,0.09,Unclaimed
+LF-2025-00300,2025-09-08,Monorail,Luggage strap or Tag,Black luggage strap,Luggage strap or Tag,0.85,Duffle bag,0.09,Unclaimed
+LF-2025-00301,2025-09-09,Disney California Adventure,Coat - Jacket,"Reversible clear and gold jacket, Patagonia, 2X",Vest,0.48,Coat - Jacket,0.32,Claimed
+LF-2025-00302,2025-09-09,Disney California Adventure,Shirt,"Silver polo shirt, adult M; engraved initials (redacted)",Shirt,0.86,Sweater,0.07,Unclaimed
+LF-2025-00303,2025-09-10,Disney Springs,Gloves,"Single green glove, right hand",Gloves,0.97,Assorted Items,0.01,Unclaimed
+LF-2025-00304,2025-09-11,Animal Kingdom,Coat - Jacket,"Brown leather jacket, adult size adult M",Hoodie,0.53,Coat - Jacket,0.26,Unclaimed
+LF-2025-00305,2025-09-12,Blizzard Beach,iPad,"iPad mini in Spigen keyboard case, locked",iPad,0.71,Kindle or eReader Device,0.12,Claimed
+LF-2025-00306,2025-09-12,Hollywood Studios,Laptop,"Lenovo Yoga, lock screen shows a dog",Laptop,0.76,MacBook,0.11,Claimed
+LF-2025-00307,2025-09-12,Disney California Adventure,Coat - Jacket,"Reversible light pink and yellow jacket, Uniqlo, toddler 3T",Hoodie,0.43,Coat - Jacket,0.36,Unclaimed
+LF-2025-00308,2025-09-14,Resort Bus,Medical Prescriptions,Ozempic pen in beige insulated bag,Medical Prescriptions,0.81,Pill Case,0.14,Unclaimed
+LF-2025-00309,2025-09-15,Skyliner,Tablet,"Lenovo Tab, lock screen shows a family photo, PIN required",Tablet,0.68,Kindle or eReader Device,0.11,Donated
+LF-2025-00310,2025-09-16,Resort Hotel,Perfume,"Dior perfume, small bottle",Perfume,0.8,Cologne,0.06,Discarded
+LF-2025-00311,2025-09-16,Blizzard Beach,Water bottle,"CamelBak water bottle, purple, covered in Disney stickers",Water bottle,0.77,Drinking cup,0.18,Unclaimed
+LF-2025-00312,2025-09-17,Disney California Adventure,Blankets,"Simba baby blanket, black",Blankets,0.76,Pillows,0.23,Donated
+LF-2025-00313,2025-09-18,Skyliner,Cologne,Yves Saint Laurent cologne; engraved initials (redacted),Cologne,0.63,Toiletry bag,0.29,Donated
+LF-2025-00314,2025-09-20,EPCOT,Shoes,"Light pink Nike sneakers, kids size",Shoes,0.67,Boots,0.21,Donated
+LF-2025-00315,2025-09-20,Animal Kingdom,Medical Prescriptions,Prescription bottle of eye drops,Medical Prescriptions,0.94,Pill Case,0.03,Discarded
+LF-2025-00316,2025-09-21,Hollywood Studios,iPad,"iPad mini, anime stickers on back",iPad,0.88,Kindle or eReader Device,0.06,Shipped
+LF-2025-00317,2025-09-21,Resort Hotel,Prescription glasses,"Teal cat-eye glasses, Maui Jim",Prescription glasses,0.94,Pill Case,0.05,Returned to Guest
+LF-2025-00318,2025-09-22,Disneyland Park,Coat - Jacket,"Black trench coat with belt, size L",Coat - Jacket,0.73,Hoodie,0.19,Unclaimed
+LF-2025-00319,2025-09-22,Disney Cruise Line,Laptop,"Microsoft Surface with school asset tag, no case",Laptop,0.64,Tablet,0.33,Unclaimed
+LF-2025-00320,2025-09-23,Hollywood Studios,Coat - Jacket,"Lightweight purple windbreaker, The North Face logo on chest",Coat - Jacket,0.8,Vest,0.17,Returned to Guest
+LF-2025-00321,2025-09-23,Magic Kingdom,Coat - Jacket,"Zara puffer jacket in orange with hood, adult L",Sweater,0.42,Hoodie,0.2,Unclaimed
+LF-2025-00322,2025-09-23,Magic Kingdom,Medical Prescriptions,Prescription bottle of EpiPen,Medical - Other,0.41,Medical Prescriptions,0.1,Returned to Guest
+LF-2025-00323,2025-09-25,Disney Springs,iPad,"iPad Pro, tan case, lock screen shows two kids at a park",iPad,0.93,Kindle or eReader Device,0.05,Donated
+LF-2025-00324,2025-09-25,Disney Cruise Line,iPad,"iPad Air, blue case, lock screen shows fireworks",Kindle or eReader Device,0.61,iPad,0.26,Shipped
+LF-2025-00325,2025-09-27,Resort Bus,Toiletry bag,Lavender hanging toiletry kit,Toiletry bag,0.88,Pouch,0.07,Discarded
+LF-2025-00326,2025-09-27,Animal Kingdom,Wallet,"Fossil card holder, beige, contains a hotel key card, family photos",Wallet,0.89,Pouch,0.07,Returned to Guest
+LF-2025-00327,2025-09-27,Resort Hotel,Stuffed Toy,Brown stuffed lemon; owner ID inside (redacted),Stuffed Toy,0.76,Disney Souvenir,0.11,Unclaimed
+LF-2025-00328,2025-09-28,Disney California Adventure,Water bottle,Maroon Owala 32 oz bottle,Water bottle,0.98,Drinking cup,0.01,Unclaimed
+LF-2025-00329,2025-09-28,EPCOT,Laptop,"Lenovo ThinkPad in yellow sleeve, will not turn on",Laptop,0.82,Tablet,0.12,Claimed
+LF-2025-00330,2025-09-29,Monorail,Gloves,"Brown gloves, youth L",Gloves,0.8,Assorted Items,0.1,Claimed
+LF-2025-00331,2025-09-30,Resort Hotel,iPhone,"iPhone 13, clear case, a castle at night wallpaper",iPhone,0.79,"Android, Blackberry, Windows, Other",0.1,Shipped
+LF-2025-00332,2025-10-01,EPCOT,Coat - Jacket,"Eddie Bauer rain shell, yellow, packable hood",Coat - Jacket,0.69,Sweater,0.28,Discarded
+LF-2025-00333,2025-10-02,Magic Kingdom,Not Listed,Brown reusable ice packs,Not Listed,0.79,Assorted Items,0.15,Unclaimed
+LF-2025-00334,2025-10-04,EPCOT,Coat - Jacket,"Reversible gold and light pink jacket, The North Face, toddler 3T",Coat - Jacket,0.64,Sweater,0.28,Unclaimed
+LF-2025-00335,2025-10-07,Disneyland Park,Toy,Grey toy school bus,Stuffed Toy,0.62,Toy,0.35,Claimed
+LF-2025-00336,2025-10-08,EPCOT,Medical Prescriptions,EpiPen in green insulated bag,Medical Prescriptions,0.94,Medical - Other,0.05,Donated
+LF-2025-00337,2025-10-08,Animal Kingdom,Wallet,"Olive green zip-around wallet with a gift card, a park ticket",Pocketbook/Purse,0.49,Pouch,0.21,Unclaimed
+LF-2025-00338,2025-10-08,Disney California Adventure,Earbuds,Purple wireless earbuds in charging case,Earbuds,0.63,Headphones,0.23,Claimed
+LF-2025-00339,2025-10-09,Monorail,Prescription glasses,Clear round-frame prescription glasses,Pill Case,0.46,Prescription glasses,0.23,Unclaimed
+LF-2025-00340,2025-10-09,Animal Kingdom,Hat,Youth olive green bucket hat with Winnie the Pooh,Hat,0.67,Disney Minnie/Mickey Ears,0.14,Unclaimed
+LF-2025-00341,2025-10-10,Animal Kingdom,iPhone,"iPhone 13 in lavender case, lock screen shows a castle at night",iPhone,0.77,"Android, Blackberry, Windows, Other",0.17,Shipped
+LF-2025-00342,2025-10-11,Animal Kingdom,Water bottle,"Zak! water bottle, blue, covered in a cactus sticker",Travel mug,0.41,Water bottle,0.21,Returned to Guest
+LF-2025-00343,2025-10-11,Skyliner,Disney Minnie/Mickey Ears,Buzz Lightyear ears with light-up bow,Disney Minnie/Mickey Ears,0.65,Hat,0.09,Unclaimed
+LF-2025-00344,2025-10-11,EPCOT,"Android, Blackberry, Windows, Other","Google Pixel in white case, pattern lock","Android, Blackberry, Windows, Other",0.63,iPhone,0.2,Shipped
+LF-2025-00345,2025-10-12,Animal Kingdom,Not Listed,Zip bag with markers,Disney Souvenir,0.54,Not Listed,0.31,Returned to Guest
+LF-2025-00346,2025-10-13,Animal Kingdom,Assorted Items,Bag with clothing and a pink hat,Duffle bag,0.43,Assorted Items,0.16,Returned to Guest
+LF-2025-00347,2025-10-15,Animal Kingdom,Charger,Purple USB-C charger and cable,Charger,0.7,Headphones,0.16,Shipped
+LF-2025-00348,2025-10-16,Disney Springs,iPad,"iPad mini in OtterBox keyboard case, locked",iPad,0.81,Kindle or eReader Device,0.18,Returned to Guest
+LF-2025-00349,2025-10-16,Disney California Adventure,Coat - Jacket,Youth orange Old Navy coat with hood; owner ID inside (redacted),Hoodie,0.48,Sweater,0.36,Shipped
+LF-2025-00350,2025-10-16,Blizzard Beach,Sunglasses,Tan polarized sunglasses in case,Sunglasses,0.62,Prescription glasses,0.19,Unclaimed
+LF-2025-00351,2025-10-16,Disneyland Park,Ski Goggles,Orange Smith ski goggles,Ski Goggles,0.94,Swim Goggles,0.03,Claimed
+LF-2025-00352,2025-10-17,Magic Kingdom,Hat,Youth silver bucket hat with Simba,Hat,0.72,Disney Minnie/Mickey Ears,0.15,Returned to Guest
+LF-2025-00353,2025-10-19,Disneyland Park,Sunglasses,Maui Jim grey sunglasses,Prescription glasses,0.52,Sunglasses,0.16,Claimed
+LF-2025-00354,2025-10-20,Skyliner,Disney Minnie/Mickey Ears,The Lion King ears with sequins,Disney Souvenir,0.57,Disney Minnie/Mickey Ears,0.3,Unclaimed
+LF-2025-00355,2025-10-20,Resort Hotel,Wallet,"Fossil card holder, orange, contains a library card",Wallet,0.92,Pocketbook/Purse,0.05,Unclaimed
+LF-2025-00356,2025-10-22,Hollywood Studios,Disney Bubble Wands,Frozen light-up bubble wand,Disney Bubble Wands,0.74,Toy,0.19,Donated
+LF-2025-00357,2025-10-22,Magic Kingdom,Toiletry bag,Silver hanging toiletry kit,Pouch,0.51,Toiletry bag,0.3,Discarded
+LF-2025-00358,2025-10-23,Hollywood Studios,Coat - Jacket,"Lightweight light blue windbreaker, Zara logo on chest",Coat - Jacket,0.64,Sweater,0.21,Donated
+LF-2025-00359,2025-10-23,Typhoon Lagoon,Coat - Jacket,Orange denim jacket with Grogu patch,Hoodie,0.44,Coat - Jacket,0.11,Returned to Guest
+LF-2025-00360,2025-10-24,Disney Springs,Coat - Jacket,"Grey trench coat with belt, size youth L",Coat - Jacket,0.75,Vest,0.09,Claimed
+LF-2025-00361,2025-10-27,Hollywood Studios,Notebook,Blue spiral notebook,Notebook,0.68,Assorted Items,0.12,Claimed
+LF-2025-00362,2025-10-28,Typhoon Lagoon,Charger,Grey USB-C charger and cable,Charger,0.71,Electronics - Other,0.09,Unclaimed
+LF-2025-00363,2025-10-29,Disney Cruise Line,Disney MagicBands,Kids olive green MagicBand,Disney MagicBands,0.76,Disney Souvenir,0.08,Donated
+LF-2025-00364,2025-10-30,Resort Hotel,Cooler,Grey soft cooler with food items,Cooler,0.68,Lunch Bag or Box,0.29,Claimed
+LF-2025-00365,2025-10-31,Disneyland Park,Vest,"Silver puffy vest, Lululemon, youth S",Vest,0.64,Sweater,0.15,Unclaimed
+LF-2025-00366,2025-11-03,Magic Kingdom,Disney Souvenir,Up autograph book,Disney Souvenir,0.9,Stuffed Toy,0.05,Shipped
+LF-2025-00367,2025-11-03,Disneyland Park,Wallet,"Silver Fossil wallet containing cash, coins; name label present (redacted)",Wallet,0.68,Pocketbook/Purse,0.1,Shipped
+LF-2025-00368,2025-11-03,EPCOT,Medical Prescriptions,"Insulin pen, pharmacy label",Medical Prescriptions,0.67,Pill Case,0.22,Discarded
+LF-2025-00369,2025-11-04,Disney Springs,Disney MagicBands,Tan MagicBand with Donald Duck design,Disney Souvenir,0.38,Jewelry multiple types,0.19,Unclaimed
+LF-2025-00370,2025-11-05,EPCOT,Toy,Grogu action figure,Toy,0.95,Disney Souvenir,0.04,Unclaimed
+LF-2025-00371,2025-11-05,Hollywood Studios,Kindle or eReader Device,"Kobo e-reader, teal sleeve",Kindle or eReader Device,0.69,Tablet,0.24,Unclaimed
+LF-2025-00372,2025-11-06,Disney California Adventure,Laptop,"Asus Zenbook, tan, a rainbow sticker on lid",Laptop,0.7,Tablet,0.15,Unclaimed
+LF-2025-00373,2025-11-06,Disney Springs,Dress -  Skirt,"Yellow floral sundress, women's 2X",Dress -  Skirt,0.78,Shirt,0.14,Unclaimed
+LF-2025-00374,2025-11-07,Blizzard Beach,Gloves,Beige mittens,Hat,0.45,Assorted Items,0.27,Unclaimed
+LF-2025-00375,2025-11-08,Disneyland Park,iPad,"iPad, sports team stickers on back",iPad,0.94,Tablet,0.05,Unclaimed
+LF-2025-00376,2025-11-08,Disney Cruise Line,iPad,"iPad Pro with Logitech case and stylus, cracked screen",iPad,0.65,Tablet,0.16,Shipped
+LF-2025-00377,2025-11-10,Magic Kingdom,Coat - Jacket,"Purple trench coat with belt, size XS",Coat - Jacket,0.83,Hoodie,0.1,Returned to Guest
+LF-2025-00378,2025-11-11,EPCOT,Laptop,"HP Pavilion in clear sleeve, will not turn on",Laptop,0.69,MacBook,0.24,Claimed
+LF-2025-00379,2025-11-11,Magic Kingdom,Duffle bag,Grey Gap gym bag,Duffle bag,0.8,Assorted Items,0.12,Unclaimed
+LF-2025-00380,2025-11-11,EPCOT,Coat - Jacket,Lavender denim jacket with Princess Tiana patch,Coat - Jacket,0.94,Sweater,0.02,Unclaimed
+LF-2025-00381,2025-11-11,Hollywood Studios,Coat - Jacket,"Uniqlo rain shell, green, packable hood",Hoodie,0.43,Coat - Jacket,0.32,Shipped
+LF-2025-00382,2025-11-13,Disney Cruise Line,Shirt,"Beige button-down shirt, Old Navy, XL",Sweater,0.46,Shirt,0.3,Donated
+LF-2025-00383,2025-11-13,Resort Bus,Electronics - Other,Teal portable power bank,Electronics - Other,0.95,Charger,0.03,Unclaimed
+LF-2025-00384,2025-11-14,Resort Hotel,Coat - Jacket,"Red trench coat with belt, size adult L",Coat - Jacket,0.96,Sweater,0.02,Claimed
+LF-2025-00385,2025-11-15,Disney California Adventure,iPhone,"iPhone 14, clear case, a car wallpaper",iPhone,0.63,iPad,0.13,Unclaimed
+LF-2025-00386,2025-11-15,Magic Kingdom,Tablet,"Lenovo Tab, gold protective case",Tablet,0.76,iPad,0.22,Unclaimed
+LF-2025-00387,2025-11-16,Disneyland Park,Sweater,"Eddie Bauer beige pullover, L",Sweater,0.73,Shirt,0.26,Unclaimed
+LF-2025-00388,2025-11-16,Animal Kingdom,Toiletry bag,Green hanging toiletry kit,Toiletry bag,0.79,Duffle bag,0.16,Returned to Guest
+LF-2025-00389,2025-11-17,Resort Hotel,Sunglasses,Lavender polarized sunglasses in case,Sunglasses,0.62,Ski Goggles,0.28,Discarded
+LF-2025-00390,2025-11-17,EPCOT,Boots,"Light pink rain boots, kids",Boots,0.7,Sandals,0.13,Returned to Guest
+LF-2025-00391,2025-11-17,Animal Kingdom,Disney MagicBands,"Toy Story MagicBand+, linked to guest account",Jewelry multiple types,0.4,Disney Souvenir,0.19,Unclaimed
+LF-2025-00392,2025-11-17,Magic Kingdom,Medical - Other,Blood pressure pills,Medical - Other,0.73,Pill Case,0.11,Unclaimed
+LF-2025-00393,2025-11-17,Resort Bus,Drinking cup,Maroon Zak! cup with lid,Drinking cup,0.69,Disney Souvenir,0.12,Unclaimed
+LF-2025-00394,2025-11-17,Animal Kingdom,iPad,"iPad, Studio Ghibli stickers on back",iPad,0.76,Tablet,0.06,Unclaimed
+LF-2025-00395,2025-11-19,Disney Cruise Line,Earbuds,Sony earbuds in light pink case,Earbuds,0.91,Headphones,0.07,Unclaimed
+LF-2025-00396,2025-11-19,Blizzard Beach,Laptop,"Asus Zenbook, lavender, anime stickers on lid",Tablet,0.58,Laptop,0.11,Unclaimed
+LF-2025-00397,2025-11-20,Disneyland Park,Coat - Jacket,"Zip up fleece jacket, green, M, zipper pockets",Coat - Jacket,0.75,Hoodie,0.11,Discarded
+LF-2025-00398,2025-11-20,Disney Springs,Coffee cup,Navy blue ceramic coffee cup with Figment,Coffee cup,0.97,Travel mug,0.02,Discarded
+LF-2025-00399,2025-11-20,Animal Kingdom,Prescription glasses,Maui Jim prescription glasses in light blue case,Prescription glasses,0.71,Sunglasses,0.2,Unclaimed
+LF-2025-00400,2025-11-21,Typhoon Lagoon,Coat - Jacket,"Light blue leather jacket, adult size XL",Coat - Jacket,0.8,Sweater,0.19,Unclaimed
+LF-2025-00401,2025-11-22,Animal Kingdom,Wallet,"Green zip-around wallet with receipts, a passport",Wallet,0.71,Pocketbook/Purse,0.17,Unclaimed
+LF-2025-00402,2025-11-22,Disneyland Park,Pouch,Olive green zipper pouch with toiletries; name label present (redacted),Pouch,0.74,Wallet,0.14,Returned to Guest
+LF-2025-00403,2025-11-23,Disney Springs,Prescription glasses,"Orange cat-eye glasses, Warby Parker",Prescription glasses,0.75,Pill Case,0.08,Unclaimed
+LF-2025-00404,2025-11-23,Resort Hotel,Assorted Items,"Silver shirt, socks, and swimsuit in bag",Assorted Items,0.71,Not Listed,0.19,Unclaimed
+LF-2025-00405,2025-11-24,Resort Hotel,Laptop,"Asus Zenbook, silver, sports team stickers on lid",Laptop,0.88,Tablet,0.11,Shipped
+LF-2025-00406,2025-11-24,Animal Kingdom,Laptop,"Lenovo Yoga in yellow sleeve, will not turn on",Tablet,0.45,MacBook,0.34,Unclaimed
+LF-2025-00407,2025-11-25,Typhoon Lagoon,Not Listed,Tan umbrella,Not Listed,0.78,Disney Souvenir,0.11,Claimed
+LF-2025-00408,2025-11-25,Typhoon Lagoon,Coat - Jacket,"Grey Patagonia zip-up jacket, size youth L",Hoodie,0.58,Coat - Jacket,0.16,Discarded
+LF-2025-00409,2025-11-26,EPCOT,Earbuds,Maroon wireless earbuds in charging case,Earbuds,0.76,Headphones,0.07,Unclaimed
+LF-2025-00410,2025-11-26,Magic Kingdom,Yoga Mat,Maroon yoga mat,Yoga Mat,0.89,Not Listed,0.05,Unclaimed
+LF-2025-00411,2025-11-27,Magic Kingdom,Water bottle,"Hydro Flask water bottle, red, covered in a heart-shaped sticker",Water bottle,0.75,Drinking cup,0.1,Returned to Guest
+LF-2025-00412,2025-11-29,Magic Kingdom,Disney Bubble Wands,Grogu bubble wand,Disney Bubble Wands,0.66,Toy,0.31,Unclaimed
+LF-2025-00413,2025-11-29,Hollywood Studios,Disney MagicBands,"Moana MagicBand+, linked to guest account",Disney Souvenir,0.52,Jewelry multiple types,0.35,Returned to Guest
+LF-2025-00414,2025-11-29,Disneyland Park,Coat - Jacket,"Lightweight purple windbreaker, Zara logo on chest",Coat - Jacket,0.65,Vest,0.2,Unclaimed
+LF-2025-00415,2025-11-29,Disneyland Park,iPad,"iPad mini, blue case, lock screen shows a dog",iPad,0.72,Tablet,0.24,Unclaimed
+LF-2025-00416,2025-11-29,Magic Kingdom,Water bottle,Maroon CamelBak 64 oz bottle,Travel mug,0.49,Water bottle,0.17,Returned to Guest
+LF-2025-00417,2025-11-30,Disneyland Park,Wallet,Yellow Chip and Dale wallet with a park ticket,Wallet,0.97,Pocketbook/Purse,0.02,Unclaimed
+LF-2025-00418,2025-11-30,Animal Kingdom,MacBook,"MacBook Pro 14 in with cracked corner, no charger; name label present (redacted)",MacBook,0.84,iPad,0.11,Unclaimed
+LF-2025-00419,2025-11-30,Animal Kingdom,Hoodie,"Lavender Nike hoodie, size XL",Hoodie,0.67,Sweater,0.17,Claimed
+LF-2025-00420,2025-11-30,Resort Bus,Coat - Jacket,Olive green denim jacket with Minnie patch,Coat - Jacket,0.92,Vest,0.05,Claimed
+LF-2025-00421,2025-12-01,Resort Hotel,Prescription glasses,Kids purple prescription glasses with strap,Prescription glasses,0.91,Pill Case,0.06,Returned to Guest
+LF-2025-00422,2025-12-01,Hollywood Studios,Wallet,"Blue wristlet wallet, contents: a passport, receipts",Pocketbook/Purse,0.46,Pouch,0.15,Claimed
+LF-2025-00423,2025-12-01,Magic Kingdom,Laptop,"Acer Aspire, lock screen shows a family photo",MacBook,0.45,Tablet,0.19,Claimed
+LF-2025-00424,2025-12-02,Animal Kingdom,Coat - Jacket,Youth green Lululemon coat with hood; owner ID inside (redacted),Vest,0.42,Coat - Jacket,0.36,Returned to Guest
+LF-2025-00425,2025-12-03,EPCOT,Travel mug,"Simple Modern travel mug, orange, 32 oz",Coffee cup,0.42,Travel mug,0.25,Claimed
+LF-2025-00426,2025-12-03,Disney Springs,Jeans,Kids black denim jeans,Shirt,0.45,Jeans,0.25,Unclaimed
+LF-2025-00427,2025-12-04,EPCOT,Pouch,Purple zipper pouch with toiletries,Pouch,0.76,Wallet,0.1,Unclaimed
+LF-2025-00428,2025-12-04,Disneyland Park,MacBook,MacBook Air in clear neoprene pouch; owner ID inside (redacted),MacBook,0.96,iPad,0.03,Claimed
+LF-2025-00429,2025-12-05,Magic Kingdom,Water bottle,Contigo bottle with Simba design,Water bottle,0.92,Drinking cup,0.03,Claimed
+LF-2025-00430,2025-12-05,Magic Kingdom,Laptop,"Dell XPS, navy blue, sports team stickers on lid",Laptop,0.67,Tablet,0.29,Unclaimed
+LF-2025-00431,2025-12-05,Disney Cruise Line,Coat - Jacket,"Lightweight teal windbreaker, Lululemon logo on chest",Coat - Jacket,0.69,Sweater,0.2,Unclaimed
+LF-2025-00432,2025-12-06,EPCOT,Laptop,"Acer Aspire, grey, a heart-shaped sticker on lid",Laptop,0.82,MacBook,0.15,Donated
+LF-2025-00433,2025-12-07,Typhoon Lagoon,Toy,Green toy car,Disney Souvenir,0.43,Toy,0.17,Unclaimed
+LF-2025-00434,2025-12-07,Resort Hotel,Sunglasses,Teal polarized sunglasses in case,Sunglasses,0.7,Prescription glasses,0.27,Unclaimed
+LF-2025-00435,2025-12-07,Disney California Adventure,Wallet,"Brown Figment wallet with a park ticket, a library card, a debit card",Pocketbook/Purse,0.64,Wallet,0.11,Returned to Guest
+LF-2025-00436,2025-12-08,EPCOT,Wallet,"Gold Simba wallet with coins, cash",Wallet,0.7,Pocketbook/Purse,0.27,Returned to Guest
+LF-2025-00437,2025-12-08,Disney Cruise Line,Headphones,Gold Sony noise-cancelling headphones,Headphones,0.74,Airpods/Case,0.18,Unclaimed
+LF-2025-00438,2025-12-08,Blizzard Beach,Nintendo,"Nintendo Switch Lite, purple",Nintendo,0.86,Electronics - Other,0.09,Donated
+LF-2025-00439,2025-12-09,Disneyland Park,Wallet,"Yellow wristlet wallet, contents: coins",Wallet,0.97,Pouch,0.01,Returned to Guest
+LF-2025-00440,2025-12-09,EPCOT,Airpods/Case,"AirPods, only one earbud in case",Headphones,0.43,Airpods/Case,0.29,Unclaimed
+LF-2025-00441,2025-12-11,Blizzard Beach,Medical - Other,Inhaler,Medical Prescriptions,0.5,Pill Case,0.4,Unclaimed
+LF-2025-00442,2025-12-13,Magic Kingdom,"Android, Blackberry, Windows, Other","OnePlus, a cat lock screen, light blue case; engraved initials (redacted)","Android, Blackberry, Windows, Other",0.76,iPhone,0.11,Unclaimed
+LF-2025-00443,2025-12-14,Disney Cruise Line,Pocketbook/Purse,Blue Vera Bradley crossbody purse with several credit cards,Pocketbook/Purse,0.77,Backpack,0.18,Unclaimed
+LF-2025-00444,2025-12-14,Hollywood Studios,Swimwear,"Lavender swim trunks, youth S",Swimwear,0.86,Assorted Items,0.09,Unclaimed
+LF-2025-00445,2025-12-16,Magic Kingdom,Not Listed,Shopping bag from park merchandise store,Not Listed,0.81,Disney Souvenir,0.18,Claimed
+LF-2025-00446,2025-12-17,Disney California Adventure,Boots,"Lavender rain boots, kids",Boots,0.92,Shoes,0.04,Donated
+LF-2025-00447,2025-12-17,Resort Bus,Laptop,"HP Pavilion in navy blue sleeve, will not turn on",Laptop,0.67,MacBook,0.14,Returned to Guest
+LF-2025-00448,2025-12-18,Animal Kingdom,Headphones,Purple Beats over-ear headphones,Headphones,0.84,Airpods/Case,0.13,Unclaimed
+LF-2025-00449,2025-12-19,Skyliner,Boots,"Light blue rain boots, kids",Boots,0.64,Sandals,0.17,Unclaimed
+LF-2025-00450,2025-12-19,Typhoon Lagoon,Water bottle,"Hydro Flask water bottle, light pink, covered in national park stickers",Water bottle,0.67,Drinking cup,0.2,Unclaimed
+LF-2025-00451,2025-12-20,Animal Kingdom,Laptop,"Dell XPS with school asset tag, no case",Laptop,0.88,Tablet,0.07,Unclaimed
+LF-2025-00452,2025-12-20,Hollywood Studios,Laptop,"Dell Latitude, lock screen shows a beach sunset",Laptop,0.9,Tablet,0.08,Returned to Guest
+LF-2025-00453,2025-12-20,Animal Kingdom,Headphones,Teal Sony noise-cancelling headphones,Headphones,0.64,Earbuds,0.17,Returned to Guest
+LF-2025-00454,2025-12-20,Hollywood Studios,Sunglasses,Oakley light blue sunglasses,Prescription glasses,0.6,Sunglasses,0.19,Unclaimed
+LF-2025-00455,2025-12-20,Magic Kingdom,Duffle bag,Lavender Adidas gym bag,Duffle bag,0.91,Assorted Items,0.05,Claimed
+LF-2025-00456,2025-12-21,Magic Kingdom,Laptop,"Chromebook, yellow, Disney stickers on lid",Laptop,0.79,MacBook,0.19,Unclaimed
+LF-2025-00457,2025-12-21,Resort Bus,Disney Minnie/Mickey Ears,Inside Out ears with sequins,Disney Minnie/Mickey Ears,0.92,Hat,0.06,Shipped
+LF-2025-00458,2025-12-21,Monorail,Prescription glasses,"Yellow cat-eye glasses, Oakley",Prescription glasses,0.97,Pill Case,0.01,Returned to Guest
+LF-2025-00459,2025-12-21,EPCOT,iPhone,iPhone 16 with Donald Duck case and card holder,iPhone,0.96,iPad,0.03,Unclaimed
+LF-2025-00460,2025-12-22,Animal Kingdom,Coat - Jacket,"Silver trench coat with belt, size adult L",Coat - Jacket,0.8,Vest,0.1,Unclaimed
+LF-2025-00461,2025-12-22,Disney Springs,iPhone,"iPhone SE, clear case, a castle at night wallpaper",iPhone,0.96,"Android, Blackberry, Windows, Other",0.02,Claimed
+LF-2025-00462,2025-12-22,EPCOT,MacBook,"MacBook Pro 14 in, navy blue, Disney stickers on top",MacBook,0.93,Laptop,0.06,Claimed
+LF-2025-00463,2025-12-22,EPCOT,Pouch,White zipper pouch with toiletries,Pouch,0.66,Wallet,0.27,Unclaimed
+LF-2025-00464,2025-12-23,Animal Kingdom,Coat - Jacket,"Columbia puffer jacket in tan with hood, adult L",Coat - Jacket,0.96,Hoodie,0.01,Unclaimed
+LF-2025-00465,2025-12-23,EPCOT,Wallet,"Tommy Hilfiger card holder, light blue, contains coins",Wallet,0.69,Pocketbook/Purse,0.19,Claimed
+LF-2025-00466,2025-12-23,Disneyland Park,Shirt,"Lavender Toy Story t-shirt, youth M",Shirt,0.87,Assorted Items,0.12,Unclaimed
+LF-2025-00467,2025-12-23,Resort Bus,Wallet,"Blue wristlet wallet, contents: an insurance card; name label present (redacted)",Wallet,0.66,Pocketbook/Purse,0.2,Shipped
+LF-2025-00468,2025-12-23,Magic Kingdom,Disney Minnie/Mickey Ears,Silver Minnie ears with bow,Disney Minnie/Mickey Ears,0.78,Disney Souvenir,0.12,Returned to Guest
+LF-2025-00469,2025-12-23,Magic Kingdom,Digital Media Player,Light pink kids MP3 player,Digital Media Player,0.87,Toy,0.1,Unclaimed
+LF-2025-00470,2025-12-24,Magic Kingdom,Prescription glasses,"Gold cat-eye glasses, Zenni",Prescription glasses,0.91,Pill Case,0.08,Unclaimed
+LF-2025-00471,2025-12-24,Disney Springs,Coat - Jacket,"Zip up fleece jacket, light blue, toddler 3T, zipper pockets",Vest,0.64,Coat - Jacket,0.24,Unclaimed
+LF-2025-00472,2025-12-24,EPCOT,Lunch Bag or Box,Tan insulated lunch bag with Donald Duck,Lunch Bag or Box,0.8,Cooler,0.15,Unclaimed
+LF-2025-00473,2025-12-24,Blizzard Beach,Not Listed,Olive green reusable ice packs,Not Listed,0.9,Disney Souvenir,0.08,Unclaimed
+LF-2025-00474,2025-12-25,EPCOT,Sweater,"Zippered orange workout sweater, adult M",Shirt,0.43,Sweater,0.22,Shipped
+LF-2025-00475,2025-12-25,Skyliner,Laptop,"Lenovo ThinkPad with school asset tag, no case",Laptop,0.72,Tablet,0.26,Unclaimed
+LF-2025-00476,2025-12-25,Hollywood Studios,Cooler,Yellow Simple Modern cooler,Cooler,0.72,Backpack,0.19,Discarded
+LF-2025-00477,2025-12-25,EPCOT,Swim Goggles,Kids swim goggles with purple strap,Swim Goggles,0.81,Ski Goggles,0.12,Claimed
+LF-2025-00478,2025-12-25,EPCOT,Coat - Jacket,"Zip up fleece jacket, silver, youth S, zipper pockets",Coat - Jacket,0.93,Vest,0.06,Unclaimed
+LF-2025-00479,2025-12-25,Disney California Adventure,Coat - Jacket,"Lightweight blue windbreaker, Old Navy logo on chest",Coat - Jacket,0.77,Sweater,0.21,Claimed
+LF-2025-00480,2025-12-25,Disney California Adventure,Water bottle,Owala bottle with Baby Yoda design,Drinking cup,0.47,Travel mug,0.36,Unclaimed
+LF-2025-00481,2025-12-26,Magic Kingdom,Laptop,"HP Pavilion in olive green sleeve, will not turn on",Tablet,0.47,Laptop,0.25,Unclaimed
+LF-2025-00482,2025-12-26,Hollywood Studios,Coat - Jacket,"Reversible lavender and light pink jacket, H&M, L",Coat - Jacket,0.97,Sweater,0.01,Unclaimed
+LF-2025-00483,2025-12-26,EPCOT,Medical Prescriptions,Prescription bottle of antibiotics; name label present (redacted),Medical Prescriptions,0.95,Medical - Other,0.01,Shipped
+LF-2025-00484,2025-12-26,Magic Kingdom,Disney Souvenir,Purple Maleficent light-up spinner,Disney Souvenir,0.95,Stuffed Toy,0.04,Returned to Guest
+LF-2025-00485,2025-12-27,EPCOT,Yoga Mat,Silver yoga mat,Yoga Mat,0.84,Not Listed,0.07,Claimed
+LF-2025-00486,2025-12-28,Skyliner,Hat,Teal sun hat,Hat,0.77,Cap,0.2,Unclaimed
+LF-2025-00487,2025-12-28,EPCOT,iPhone,iPhone 14 with Baby Yoda case and card holder,iPhone,0.77,"Android, Blackberry, Windows, Other",0.09,Donated
+LF-2025-00488,2025-12-28,Magic Kingdom,Nintendo,"Nintendo Switch Lite, pink",Nintendo,0.85,Toy,0.1,Returned to Guest
+LF-2025-00489,2025-12-28,Disney Springs,Water bottle,"Zak! water bottle, teal, covered in national park stickers",Water bottle,0.86,Drinking cup,0.07,Unclaimed
+LF-2025-00490,2025-12-29,Animal Kingdom,iPhone,"iPhone 13, cracked screen, navy blue case",iPhone,0.8,iPad,0.1,Unclaimed
+LF-2025-00491,2025-12-29,Magic Kingdom,Hat,White Columbia hat,Hat,0.74,Disney Minnie/Mickey Ears,0.12,Discarded
+LF-2025-00492,2025-12-29,Magic Kingdom,Disney MagicBands,Light blue MagicBand with Baby Yoda design; name label present (redacted),Disney MagicBands,0.65,Jewelry multiple types,0.21,Claimed
+LF-2025-00493,2025-12-30,EPCOT,Prescription glasses,"Prada eyeglasses, maroon frames; engraved initials (redacted)",Prescription glasses,0.66,Pill Case,0.21,Claimed
+LF-2025-00494,2025-12-30,Disney Springs,Wallet,"Fossil card holder, black, contains cash",Pouch,0.44,Wallet,0.25,Donated
+LF-2025-00495,2025-12-30,Resort Bus,Sunglasses,Zoff maroon sunglasses,Sunglasses,0.75,Prescription glasses,0.2,Unclaimed
+LF-2025-00496,2025-12-30,Hollywood Studios,Stuffed Toy,"Donald Duck plush, red",Stuffed Toy,0.8,Disney Souvenir,0.13,Unclaimed
+LF-2025-00497,2025-12-31,EPCOT,Laptop,"Lenovo ThinkPad, lock screen shows a plain black background",Laptop,0.65,MacBook,0.13,Unclaimed
+LF-2025-00498,2025-12-31,Magic Kingdom,Prescription glasses,Silver round-frame prescription glasses,Prescription glasses,0.66,Pill Case,0.15,Unclaimed
+LF-2025-00499,2025-12-31,Resort Hotel,Laptop,"Lenovo Yoga in light blue sleeve, will not turn on",Laptop,0.93,Tablet,0.06,Unclaimed
+LF-2025-00500,2025-12-31,Magic Kingdom,Jewelry multiple types,Tan bracelet and necklace set,Jewelry multiple types,0.77,Not Listed,0.21,Claimed

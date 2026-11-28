@@ -1,0 +1,243 @@
+[
+  {
+    "query": "Yoda MagicBand",
+    "tests": "exact terms",
+    "relevant_ids": [
+      "LF-2025-00492"
+    ]
+  },
+  {
+    "query": "magik band star wars",
+    "tests": "typo + concept",
+    "relevant_ids": [
+      "LF-2025-00188",
+      "LF-2025-00492"
+    ]
+  },
+  {
+    "query": "Apple laptop",
+    "tests": "world knowledge (Apple = MacBook)",
+    "relevant_ids": [
+      "LF-2025-00099",
+      "LF-2025-00266",
+      "LF-2025-00418",
+      "LF-2025-00428",
+      "LF-2025-00462"
+    ]
+  },
+  {
+    "query": "baby pushchair",
+    "tests": "synonym (stroller)",
+    "relevant_ids": [
+      "LF-2025-00247",
+      "LF-2025-00248"
+    ]
+  },
+  {
+    "query": "lunchbox",
+    "tests": "compound word (lunch box)",
+    "relevant_ids": [
+      "LF-2025-00280",
+      "LF-2025-00472"
+    ]
+  },
+  {
+    "query": "weight loss injection",
+    "tests": "concept (GLP-1 pens)",
+    "relevant_ids": [
+      "LF-2025-00084",
+      "LF-2025-00131",
+      "LF-2025-00308"
+    ]
+  },
+  {
+    "query": "asthma inhaler",
+    "tests": "exact item",
+    "relevant_ids": [
+      "LF-2025-00441"
+    ]
+  },
+  {
+    "query": "spectacles for reading",
+    "tests": "synonym (eyeglasses)",
+    "relevant_ids": [
+      "LF-2025-00009",
+      "LF-2025-00063",
+      "LF-2025-00064",
+      "LF-2025-00083",
+      "LF-2025-00103",
+      "LF-2025-00135",
+      "LF-2025-00137",
+      "LF-2025-00150",
+      "LF-2025-00180",
+      "LF-2025-00210",
+      "LF-2025-00226",
+      "LF-2025-00256",
+      "LF-2025-00272",
+      "LF-2025-00290",
+      "LF-2025-00317",
+      "LF-2025-00339",
+      "LF-2025-00399",
+      "LF-2025-00403",
+      "LF-2025-00421",
+      "LF-2025-00458",
+      "LF-2025-00470",
+      "LF-2025-00493",
+      "LF-2025-00498"
+    ]
+  },
+  {
+    "query": "round eyeglasses",
+    "tests": "attribute + synonym",
+    "relevant_ids": [
+      "LF-2025-00137",
+      "LF-2025-00226",
+      "LF-2025-00290",
+      "LF-2025-00339",
+      "LF-2025-00498"
+    ]
+  },
+  {
+    "query": "rain jacket",
+    "tests": "synonym (rain shell)",
+    "relevant_ids": [
+      "LF-2025-00050",
+      "LF-2025-00074",
+      "LF-2025-00085",
+      "LF-2025-00123",
+      "LF-2025-00155",
+      "LF-2025-00170",
+      "LF-2025-00205",
+      "LF-2025-00264",
+      "LF-2025-00278",
+      "LF-2025-00299",
+      "LF-2025-00320",
+      "LF-2025-00332",
+      "LF-2025-00358",
+      "LF-2025-00381",
+      "LF-2025-00414",
+      "LF-2025-00431",
+      "LF-2025-00479"
+    ]
+  },
+  {
+    "query": "mouse ears headband",
+    "tests": "Disney merch synonym",
+    "relevant_ids": [
+      "LF-2025-00040",
+      "LF-2025-00201",
+      "LF-2025-00206",
+      "LF-2025-00224",
+      "LF-2025-00229",
+      "LF-2025-00296",
+      "LF-2025-00343",
+      "LF-2025-00354",
+      "LF-2025-00457",
+      "LF-2025-00468"
+    ]
+  },
+  {
+    "query": "Buzz Lightyear",
+    "tests": "character name",
+    "relevant_ids": [
+      "LF-2025-00128",
+      "LF-2025-00251",
+      "LF-2025-00343"
+    ]
+  },
+  {
+    "query": "Switch game console",
+    "tests": "brand knowledge",
+    "relevant_ids": [
+      "LF-2025-00024",
+      "LF-2025-00438",
+      "LF-2025-00488"
+    ]
+  },
+  {
+    "query": "phone with a cat on the lock screen",
+    "tests": "natural language",
+    "relevant_ids": [
+      "LF-2025-00047",
+      "LF-2025-00142",
+      "LF-2025-00442"
+    ]
+  },
+  {
+    "query": "wallet with my passport in it",
+    "tests": "contents",
+    "relevant_ids": [
+      "LF-2025-00067",
+      "LF-2025-00082",
+      "LF-2025-00197",
+      "LF-2025-00244",
+      "LF-2025-00401",
+      "LF-2025-00422"
+    ]
+  },
+  {
+    "query": "coffee thermos for travel",
+    "tests": "synonym (travel mug)",
+    "relevant_ids": [
+      "LF-2025-00012",
+      "LF-2025-00037",
+      "LF-2025-00122",
+      "LF-2025-00212",
+      "LF-2025-00279",
+      "LF-2025-00398",
+      "LF-2025-00425"
+    ]
+  },
+  {
+    "query": "kids swim suit",
+    "tests": "synonym (swimsuit)",
+    "relevant_ids": [
+      "LF-2025-00029",
+      "LF-2025-00086",
+      "LF-2025-00260",
+      "LF-2025-00444"
+    ]
+  },
+  {
+    "query": "wireless earbuds",
+    "tests": "synonym (AirPods)",
+    "relevant_ids": [
+      "LF-2025-00062",
+      "LF-2025-00145",
+      "LF-2025-00154",
+      "LF-2025-00167",
+      "LF-2025-00219",
+      "LF-2025-00246",
+      "LF-2025-00338",
+      "LF-2025-00395",
+      "LF-2025-00409",
+      "LF-2025-00440"
+    ]
+  },
+  {
+    "query": "zapatos de ni\u00f1a",
+    "tests": "cross-language (Spanish)",
+    "relevant_ids": [
+      "LF-2025-00053",
+      "LF-2025-00056",
+      "LF-2025-00314",
+      "LF-2025-00390",
+      "LF-2025-00446",
+      "LF-2025-00449"
+    ]
+  },
+  {
+    "query": "cuddly stuffed animal",
+    "tests": "synonym (plush)",
+    "relevant_ids": [
+      "LF-2025-00046",
+      "LF-2025-00069",
+      "LF-2025-00078",
+      "LF-2025-00120",
+      "LF-2025-00168",
+      "LF-2025-00225",
+      "LF-2025-00327",
+      "LF-2025-00496"
+    ]
+  }
+]
