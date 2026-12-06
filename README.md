@@ -42,7 +42,7 @@ flowchart LR
 | `disney_search_final_starter.ipynb` | Starter notebook with `# TODO` cells and self-check `assert` cells |
 | `disney-500.csv` | 500 synthetic found-item records (no personal data) |
 | `eval_queries.json` | 20 guest queries, each labelled with the `ItemId`s of the correct items |
-| `.env.example` | Settings template (copy to `.env` only if your instructor gives you keys) |
+| `.env.example` | Settings template: copy to `.env` and fill in the endpoints, API keys and index name |
 
 ### Dataset columns
 
@@ -105,25 +105,27 @@ flowchart LR
 
 ## 4. Environment
 
-The defaults point at the class resources:
+The search index **already exists** and holds all 500 documents with their vectors, so you don't
+create or upload anything, and you don't need to sign in to Azure (no `az login`). The notebook reads
+every setting from a `.env` file in the lab folder and connects with API keys:
 
-| Setting | Default |
-|---|---|
-| Search service | `https://5350-lab.search.windows.net` |
-| Azure OpenAI | `https://5350.openai.azure.com`, deployment `text-embedding-ada-002` |
-| Sign-in | Your university account (`az login`, or a device-code prompt in the notebook) |
+| `.env` variable | Purpose | Example |
+|---|---|---|
+| `AZURE_SEARCH_ENDPOINT` | Azure AI Search service URL | `https://5350-lab.search.windows.net` |
+| `AZURE_SEARCH_API_KEY` | Search API key | *(from your instructor)* |
+| `AZURE_SEARCH_INDEX` | Name of the existing index | `disney-lostfound` |
+| `AZURE_OPENAI_ENDPOINT` | Azure OpenAI resource URL | `https://5350.openai.azure.com` |
+| `AZURE_OPENAI_API_KEY` | Azure OpenAI API key | *(from your instructor)* |
+| `AZURE_OPENAI_EMBEDDING_DEPLOYMENT` | Embedding deployment | `text-embedding-ada-002` |
 
-**Index mode.** The class search service has room for only a few indexes, so by default everyone
-**queries the shared index `disney-lostfound`**, which your instructor built with the same schema
-you will design. You still write and validate the schema and generate the embeddings yourself.
-If your instructor tells you to (or you use your own Azure subscription), set
-`BUILD_OWN_INDEX = True` to create, upload and query your own index `disney-lf-<identikey>`.
+Copy `.env.example` to `.env` and fill it in. The two API keys are required; the other settings fall
+back to the class defaults shown above. You still write and validate the schema and generate the
+embeddings yourself: Part 2 checks your schema against the existing index's field types.
 
 ```mermaid
 flowchart LR
-    S{BUILD_OWN_INDEX?}
-    S -->|False · default| A["Validate schema locally<br/>Embed 500 docs locally<br/>Query shared index disney-lostfound"]
-    S -->|True| B["Create disney-lf-&lt;identikey&gt;<br/>Upload 500 docs + vectors<br/>Query your own index"]
+    E[".env<br/>endpoints · API keys · index name"] --> C["API-key clients"]
+    C --> A["Validate schema locally<br/>Embed 500 docs locally<br/>Query the existing index"]
 ```
 
 ---
@@ -137,7 +139,8 @@ flowchart LR
 ```
 
 ### Part 0 · Setup (0 pts)
-Fill in `STUDENT_ID`, run the install, sign-in and client cells, and confirm the access check passes.
+Create your `.env` (see section 4), run the install, configuration and client cells, and confirm the access check
+shows the embeddings working and 500 documents in the index.
 
 ### Part 1 · Data preparation (2 pts)
 - Load the CSV with pandas and plot the 15 most common categories.
@@ -165,7 +168,6 @@ In a markdown cell, explain why the predicted types are filterable but **not** s
 - Write `embed(texts)` to embed a list of strings **in batches** (one API call per batch, not per document).
 - Embed all 500 documents and confirm the shape is (500, 1536).
 - Run the provided cosine-similarity sanity check and explain the result in one or two sentences.
-- `BUILD_OWN_INDEX = True` only: create the index, upload the documents and confirm there are 500 in the index.
 
 ### Part 4 · Three search functions (6 pts)
 Write `keyword_search`, `vector_search` and `hybrid_search`. Each takes `(query, top=10, filter=None)`
@@ -210,6 +212,4 @@ works, but passing them doesn't guarantee full marks: explanations and analysis 
 
 - Individual work. You may use the course notebooks, the Azure documentation and the SDK reference.
 - Submit the notebook **with outputs**. Cells that weren't executed get no credit.
-- Don't paste API keys into the notebook. If you were given keys, use `.env`.
-- `BUILD_OWN_INDEX = True` only: keep your index until grades are posted, then delete it
-  with the cleanup cell at the end of the notebook.
+- Don't paste API keys into the notebook: keep them in `.env`, which `.gitignore` keeps out of the repo.
